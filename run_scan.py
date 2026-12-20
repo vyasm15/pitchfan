@@ -139,7 +139,7 @@ def telegram(text, photo=None):
             j = {}
         if r.status_code == 200 and j.get("ok"):
             return True
-        print(f"Telegram send FAILED (HTTP {r.status_code}): {j.get('description') or r.text[:200]}")
+        tg_note(f"alert send FAILED (HTTP {r.status_code}): {j.get('description') or r.text[:200]}")
         if r.status_code == 401 or r.status_code == 404:
             print("  -> TELEGRAM_TOKEN looks wrong. Copy the token from @BotFather again.")
         elif "chat not found" in str(j.get("description", "")).lower():
@@ -152,20 +152,47 @@ def telegram(text, photo=None):
         return False
 
 
+TG_LOG = []
+
+
+def tg_note(msg):
+    print(msg)
+    TG_LOG.append(msg)
+
+
 def telegram_check():
+    import re
     tok = os.environ.get("TELEGRAM_TOKEN", "").strip()
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    print(f"Telegram: token {'set' if tok else 'MISSING'}, chat id {'set' if chat else 'MISSING'}")
+    tg_note(f"token: {'set' if tok else 'MISSING'}"
+            + (f", length {len(tok)}, format {'OK' if re.fullmatch(r'[0-9]+:[A-Za-z0-9_-]{30,}', tok) else 'NOT like 123456:ABC...'}" if tok else ""))
+    tg_note(f"chat id: {'set' if chat else 'MISSING'}"
+            + (f", {'numeric OK' if re.fullmatch(r'-?[0-9]+', chat) else 'NOT a number'}, {len(chat.lstrip('-'))} digits" if chat else ""))
     if not tok:
         return
+    base = f"https://api.telegram.org/bot{tok}"
     try:
-        j = requests.get(f"https://api.telegram.org/bot{tok}/getMe", timeout=20).json()
-        if j.get("ok"):
-            print("Telegram: bot OK -> @" + j["result"].get("username", "?"))
-        else:
-            print("Telegram: token rejected ->", j.get("description"))
+        j = requests.get(base + "/getMe", timeout=20).json()
+        tg_note("getMe: OK, bot @" + j["result"].get("username", "?") if j.get("ok") else f"getMe: token rejected -> {j.get('description')}")
+        if not j.get("ok"):
+            return
+        ups = requests.get(base + "/getUpdates", timeout=20).json().get("result", [])
+        ids = sorted({str(u.get("message", u.get("my_chat_member", {})).get("chat", {}).get("id")) for u in ups} - {"None"})
+        tg_note(f"getUpdates: {len(ups)} recent updates; people who messaged the bot: {len(ids)}"
+                + (f"; chat id matches one of them: {chat in ids}" if chat else ""))
+        if chat:
+            j = requests.post(base + "/sendMessage", data={"chat_id": chat, "text": "PitchFan test: Telegram is connected."}, timeout=20).json()
+            tg_note("test message: SENT" if j.get("ok") else f"test message: FAILED -> {j.get('description')}")
     except Exception as e:
-        print("Telegram: check failed:", e)
+        tg_note(f"check failed: {e}")
+
+
+def save_tg_log():
+    try:
+        with open(f"{DATA}/telegram_status.txt", "w") as f:
+            f.write(dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M IST") + "\n" + "\n".join(TG_LOG) + "\n")
+    except Exception as e:
+        print("could not write telegram_status:", e)
 
 
 # ---------------------------------------------------------------- helpers
@@ -258,6 +285,7 @@ def main():
         scan_tf(tf, syms, sent, history)
     save_json(f"{DATA}/sent.json", sent[-3000:])
     save_json(f"{DATA}/history.json", history[:300])
+    save_tg_log()
 
 
 if __name__ == "__main__":
