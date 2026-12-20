@@ -1,0 +1,8 @@
+2026-12-20 18:20 IST
+token: set, length 46, format OK
+chat id: set, numeric OK, 10 digits
+getMe: token rejected -> Unauthorized
+alert send FAILED (HTTP 401): Unauthorized
+alert send FAILED (HTTP 401): Unauthorized
+alert send FAILED (HTTP 401): Unauthorized
+alert send FAILED (HTTP 401): Unauthorized
