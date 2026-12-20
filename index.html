@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pitchfan signals</title>
+<meta name="theme-color" content="#0b1433">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1433;--card:#131f4a;--line:#24326a;--ink:#eef1ff;--dim:#a5aed6;--hi:#4fc1c6;--lo:#f7e463;--bad:#e8452c;--blue:#3b4fd8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.sym{font-family:"Red Hat Display",system-ui,sans-serif;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--hi)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:20px 16px 8px;max-width:760px;margin:auto}
+header h1{font-size:34px;line-height:1.05;font-weight:800}
+.upd{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--dim);font-size:13px;margin-top:8px}
+.upd b{color:var(--ink);font-weight:500}
+.fan{display:block;width:100%;height:70px;margin-top:10px}
+</style>
+<header>
+  <h1 id="headline">Pitchfan signals</h1>
+  <svg class="fan" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="0" y1="68" x2="150" y2="0" stroke="#3b4fd8" stroke-width="2"/>
+    <line x1="0" y1="68" x2="250" y2="0" stroke="#4fc1c6" stroke-width="1.5"/>
+    <line x1="0" y1="68" x2="400" y2="8" stroke="#f7e463" stroke-width="3"/>
+    <line x1="0" y1="68" x2="400" y2="34" stroke="#4fc1c6" stroke-width="1.5"/>
+    <line x1="0" y1="68" x2="400" y2="54" stroke="#3b4fd8" stroke-width="2"/>
+  </svg>
+  <div class="upd" id="upd">Loading…</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{max-width:760px;margin:auto;padding:8px 16px;display:grid;gap:8px}
+.seg{display:flex;gap:6px;overflow-x:auto}
+.seg button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:transparent;font-weight:500}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button{border-radius:10px}
+.seg button:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+</style>
+<nav>
+  <div class="in">
+    <div class="seg tabs" id="tabs"></div>
+    <div class="seg" id="tfs"></div>
+  </div>
+</nav>
+
+<style>
+main{max-width:760px;margin:auto;padding:12px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.card>button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;background:none;border:0;padding:14px 16px;min-height:44px}
+.sym{font-size:22px;font-weight:800;line-height:1.1}
+.pill{align-self:start;font-size:13px;font-weight:700;border-radius:8px;padding:3px 10px;color:#0b1433}
+.pill.HIGH{background:var(--hi)}.pill.LOW{background:var(--lo)}.pill.W2{background:transparent;color:var(--hi);border:1px solid var(--hi)}.pill.W1{background:transparent;color:var(--lo);border:1px solid var(--lo)}
+.meta{grid-column:1/-1;color:var(--dim);font-size:14px;display:flex;flex-wrap:wrap;gap:2px 14px}
+.meta b{color:var(--ink);font-weight:500}
+.tf{font-size:13px;color:var(--dim);font-weight:500;margin-left:6px}
+.more{display:none;padding:0 16px 16px}
+.card.open .more{display:block}
+.more img{width:100%;border-radius:8px;background:#fff;display:block}
+.more p{margin:10px 0 0;font-size:14px;color:var(--dim)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:500}
+.empty{color:var(--dim);padding:30px 4px;text-align:center}
+.count{color:var(--dim);font-size:14px;margin:4px 0 12px}
+footer{max-width:760px;margin:auto;padding:0 16px 40px;color:var(--dim);font-size:13px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+</style>
+<main>
+  <p class="count" id="count"></p>
+  <div id="list"></div>
+</main>
+<footer>
+  <a id="run" href="#">Run a scan now on GitHub</a><br>
+  Scans Nifty 500 automatically: hourly candles 10:20–15:20 IST, then daily, weekly and hourly at 15:50 IST on weekdays. Only finished candles are used. The page refreshes every 5 minutes.<br>
+  This finds your pattern; it is not investment advice. Check the chart before you trade.
+</footer>
+
+<script>
+{
+const TFN={'1H':'Hourly','D':'Daily','W':'Weekly'}, ORDER=['1H','D','W'];
+const TABS=[['signals','Signals'],['watching','Watching'],['history','History']];
+const st={tab:'signals',tf:'all',data:{},history:[],open:new Set()};
+try{const s=JSON.parse(localStorage.getItem('pf')||'{}');if(s.tab)st.tab=s.tab;if(s.tf)st.tf=s.tf}catch(e){}
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('en-IN',{maximumFractionDigits:2});
+const when=s=>{if(!s)return'';const d=new Date(String(s).replace(' ','T'));return isNaN(d)?s:d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:s.length>10&&!/00:00$/.test(s)?'2-digit':undefined,minute:s.length>10&&!/00:00$/.test(s)?'2-digit':undefined})};
+const tvUrl=sym=>'https://in.tradingview.com/chart/?symbol='+encodeURIComponent('NSE:'+sym);
+
+// link to the GitHub workflow (works on user.github.io/repo)
+{const m=location.hostname.match(/^([^.]+)\.github\.io$/),repo=location.pathname.split('/').filter(Boolean)[0];
+ $('run').href=m&&repo?`https://github.com/${m[1]}/${repo}/actions/workflows/scan.yml`:'https://github.com';}
+
+function save(){try{localStorage.setItem('pf',JSON.stringify({tab:st.tab,tf:st.tf}))}catch(e){}}
+
+function controls(){
+  $('tabs').innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" aria-pressed="${st.tab===k}">${l}</button>`).join('');
+  $('tfs').innerHTML=[['all','All'],...ORDER.map(t=>[t,TFN[t]])].map(([k,l])=>`<button data-tf="${k}" aria-pressed="${st.tf===k}">${l}</button>`).join('');
+}
+
+function rows(){
+  if(st.tab==='history')return st.history.filter(r=>st.tf==='all'||r.tf===st.tf);
+  return ORDER.filter(t=>st.tf==='all'||t===st.tf).flatMap(t=>(st.data[t]?.[st.tab])||[]);
+}
+
+function card(r,i){
+  const id=r.tf+r.symbol+(r.c?.[0]||'')+i, open=st.open.has(id);
+  let pill,meta;
+  if(st.tab==='watching'){
+    pill=`<span class="pill ${r.high_possible?'W2':'W1'}">${r.high_possible?'HIGH possible':'LOW only'}</span>`;
+    meta=`<span>Close <b>${num(r.last_close)}</b></span><span>L50 <b>${num(r.l50_now)}</b> (${r.to_l50_pct>0?'+':''}${num(r.to_l50_pct)}% away)</span><span>C <b>${num(r.c?.[1])}</b></span>`;
+  }else{
+    pill=`<span class="pill ${esc(r.status)}">${r.status==='HIGH'?'HIGH BUY':'LOW BUY'}</span>`;
+    meta=`<span>Close <b>${num(r.signal_close)}</b></span><span>Stop ref C <b>${num(r.c?.[1])}</b> (−${num(r.risk_pct)}%)</span><span>${esc(when(r.signal_date))}</span>`+(st.tab==='history'&&r.found?`<span>found ${esc(when(r.found))}</span>`:'');
+  }
+  return `<div class="card${open?' open':''}" data-id="${esc(id)}">
+    <button aria-expanded="${open}"><span class="sym">${esc(r.symbol)}<span class="tf">${TFN[r.tf]||esc(r.tf)}</span></span>${pill}<span class="meta">${meta}</span></button>
+    <div class="more">${r.chart?`<img loading="lazy" alt="Pitchfan chart for ${esc(r.symbol)}" src="${esc(r.chart)}" onerror="this.remove()">`:''}
+      <p>${esc(r.reason)}. A ${esc(when(r.a?.[0]))} at ${num(r.a?.[1])} · B ${esc(when(r.b?.[0]))} at ${num(r.b?.[1])} · C ${esc(when(r.c?.[0]))} at ${num(r.c?.[1])} · pullback on diagonal ${Math.round((r.hug||0)*100)}%</p>
+      <div class="links"><a href="${tvUrl(r.symbol)}" target="_blank" rel="noopener">Open in TradingView</a></div>
+    </div></div>`;
+}
+
+function render(){
+  controls();
+  const list=rows();
+  const word={signals:'new signals',watching:'setups waiting for a trigger',history:'past signals'}[st.tab];
+  $('count').textContent=`${list.length} ${word}`;
+  $('list').innerHTML=list.length?list.map(card).join(''):`<div class="empty">${st.tab==='signals'?'No new signals right now.':st.tab==='watching'?'No setups waiting.':'No signals yet.'}</div>`;
+  const hi=ORDER.flatMap(t=>st.data[t]?.signals||[]).filter(r=>r.status==='HIGH').length;
+  const all=ORDER.flatMap(t=>st.data[t]?.signals||[]).length;
+  $('headline').textContent=all?`${all} new signal${all>1?'s':''}${hi?`, ${hi} high probability`:''}`:'No new pitchfan signals';
+  $('upd').innerHTML=ORDER.map(t=>`<span>${TFN[t]} <b>${esc(st.data[t]?.updated?.replace(' IST','')||'not run yet')}</b></span>`).join('');
+}
+
+async function load(){
+  const q='?t='+Date.now();
+  await Promise.all(ORDER.map(async t=>{try{const r=await fetch(`data/tf_${t}.json${q}`,{cache:'no-store'});if(r.ok)st.data[t]=await r.json()}catch(e){}}));
+  try{const r=await fetch('data/history.json'+q,{cache:'no-store'});if(r.ok)st.history=await r.json()}catch(e){}
+  render();
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.tab){st.tab=b.dataset.tab;save();render();return}
+  if(b.dataset.tf){st.tf=b.dataset.tf;save();render();return}
+  const c=b.closest('.card');if(c){const id=c.dataset.id;st.open.has(id)?st.open.delete(id):st.open.add(id);c.classList.toggle('open');b.setAttribute('aria-expanded',c.classList.contains('open'))}
+});
+render();load();setInterval(load,5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+}
+</script>
+</body>
+</html>
