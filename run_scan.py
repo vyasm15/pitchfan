@@ -106,10 +106,13 @@ def drop_unfinished(d, tf):
 
 # ---------------------------------------------------------------- telegram
 def telegram(text, photo=None):
+    """Send a message. Returns True if Telegram accepted it, False if it failed,
+    None if Telegram is not configured (no token)."""
     tok = os.environ.get("TELEGRAM_TOKEN", "").strip()
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not tok:
-        return
+        print("Telegram: TELEGRAM_TOKEN secret is empty or missing - not sending")
+        return None
     base = f"https://api.telegram.org/bot{tok}"
     if not chat:
         try:
@@ -121,17 +124,48 @@ def telegram(text, photo=None):
         except Exception as e:
             print("Telegram getUpdates failed:", e)
         if not chat:
-            return
+            return False
     try:
         if photo and os.path.exists(photo):
             with open(photo, "rb") as f:
-                requests.post(base + "/sendPhoto", data={"chat_id": chat, "caption": text, "parse_mode": "HTML"},
-                              files={"photo": f}, timeout=30)
+                r = requests.post(base + "/sendPhoto", data={"chat_id": chat, "caption": text, "parse_mode": "HTML"},
+                                  files={"photo": f}, timeout=30)
         else:
-            requests.post(base + "/sendMessage", data={"chat_id": chat, "text": text, "parse_mode": "HTML"},
-                          timeout=30)
+            r = requests.post(base + "/sendMessage", data={"chat_id": chat, "text": text, "parse_mode": "HTML"},
+                              timeout=30)
+        try:
+            j = r.json()
+        except Exception:
+            j = {}
+        if r.status_code == 200 and j.get("ok"):
+            return True
+        print(f"Telegram send FAILED (HTTP {r.status_code}): {j.get('description') or r.text[:200]}")
+        if r.status_code == 401 or r.status_code == 404:
+            print("  -> TELEGRAM_TOKEN looks wrong. Copy the token from @BotFather again.")
+        elif "chat not found" in str(j.get("description", "")).lower():
+            print("  -> TELEGRAM_CHAT_ID is wrong, or you have not pressed Start in your bot yet.")
+        elif "blocked" in str(j.get("description", "")).lower():
+            print("  -> You have blocked the bot. Unblock it and press Start.")
+        return False
     except Exception as e:
         print("Telegram send failed:", e)
+        return False
+
+
+def telegram_check():
+    tok = os.environ.get("TELEGRAM_TOKEN", "").strip()
+    chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    print(f"Telegram: token {'set' if tok else 'MISSING'}, chat id {'set' if chat else 'MISSING'}")
+    if not tok:
+        return
+    try:
+        j = requests.get(f"https://api.telegram.org/bot{tok}/getMe", timeout=20).json()
+        if j.get("ok"):
+            print("Telegram: bot OK -> @" + j["result"].get("username", "?"))
+        else:
+            print("Telegram: token rejected ->", j.get("description"))
+    except Exception as e:
+        print("Telegram: check failed:", e)
 
 
 # ---------------------------------------------------------------- helpers
@@ -180,13 +214,14 @@ def scan_tf(tf, syms, sent, history, prices=None):
                 signals.append(row)
                 key = f"{sym}|{tf}|{s.c_date}|{s.status}"
                 if key not in sent:
-                    sent.append(key)
-                    history.insert(0, {**row, "found": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M")})
                     word = "HIGH probability BUY" if s.status == "HIGH" else "LOW probability BUY"
-                    telegram(f"<b>{word}</b>\n<b>{sym}</b> · {TF_NAME[tf]}\n"
-                             f"Signal candle {s.signal_date[:16]}  close {money(s.signal_close)}\n"
-                             f"L50 {money(s.l50_at_signal)} · C (stop ref) {money(s.c_low)}  "
-                             f"(-{row['risk_pct']}%)", chart)
+                    ok = telegram(f"<b>{word}</b>\n<b>{sym}</b> · {TF_NAME[tf]}\n"
+                                  f"Signal candle {s.signal_date[:16]}  close {money(s.signal_close)}\n"
+                                  f"L50 {money(s.l50_at_signal)} · C (stop ref) {money(s.c_low)}  "
+                                  f"(-{row['risk_pct']}%)", chart)
+                    if ok is not False:  # delivered, or Telegram not configured
+                        sent.append(key)
+                        history.insert(0, {**row, "found": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M")})
             elif s.status == "WAITING":
                 i = len(df) - 1
                 l50 = fan_value(ia, s.a_low, ib, s.b_high, ic, s.c_low, 0.5, i)
@@ -213,6 +248,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tf", default="D,W,1H")
     args = ap.parse_args()
+    telegram_check()
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(CHARTS, exist_ok=True)
     syms = symbols()
