@@ -1,10 +1,5 @@
-2026-12-20 21:47 IST
+2026-12-20 21:56 IST
 token: set, length 46, format OK
-chat id: set, numeric OK, 10 digits
+chat id: MISSING
 getMe: OK, bot @vyasm15bot
-getUpdates: 0 recent updates; people who messaged the bot: 0; chat id matches one of them: False
-test message: FAILED -> Forbidden: the bot can't send messages to the bot
-alert send FAILED (HTTP 403): Forbidden: the bot can't send messages to the bot
-alert send FAILED (HTTP 403): Forbidden: the bot can't send messages to the bot
-alert send FAILED (HTTP 403): Forbidden: the bot can't send messages to the bot
-alert send FAILED (HTTP 403): Forbidden: the bot can't send messages to the bot
+getUpdates: 1 recent updates; people who messaged the bot: 1
