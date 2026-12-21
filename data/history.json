@@ -1,5 +1,59 @@
 [
  {
+  "symbol": "IGIL",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-18 12:15",
+   455.05
+  ],
+  "b": [
+   "2026-12-18 15:15",
+   463.9
+  ],
+  "c": [
+   "2026-12-21 09:15",
+   455.15
+  ],
+  "hug": 1.0,
+  "last_close": 460.0,
+  "signal_date": "2026-12-21 11:15",
+  "signal_close": 463.0,
+  "l50": 462.71,
+  "bars_ago": 1,
+  "risk_pct": 1.7,
+  "chart": "charts/1H_IGIL_2026-12-21.png",
+  "found": "2026-12-21 13:34"
+ },
+ {
+  "symbol": "ICICILIFE",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-17 09:15",
+   449.55
+  ],
+  "b": [
+   "2026-12-18 11:15",
+   459.35
+  ],
+  "c": [
+   "2026-12-21 09:15",
+   450.75
+  ],
+  "hug": 0.5,
+  "last_close": 451.45,
+  "signal_date": "2026-12-21 10:15",
+  "signal_close": 458.2,
+  "l50": 456.71,
+  "bars_ago": 2,
+  "risk_pct": 1.63,
+  "chart": "charts/1H_ICICILIFE_2026-12-21.png",
+  "found": "2026-12-21 13:34"
+ },
+ {
   "symbol": "ZENTEC",
   "tf": "1H",
   "status": "HIGH",
