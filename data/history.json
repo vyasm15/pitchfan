@@ -1,5 +1,59 @@
 [
  {
+  "symbol": "NATCOPHARM",
+  "tf": "D",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-11 00:00",
+   805.0
+  ],
+  "b": [
+   "2026-12-14 00:00",
+   862.0
+  ],
+  "c": [
+   "2026-12-17 00:00",
+   816.75
+  ],
+  "hug": 1.0,
+  "last_close": 853.75,
+  "signal_date": "2026-12-18 00:00",
+  "signal_close": 881.65,
+  "l50": 874.58,
+  "bars_ago": 1,
+  "risk_pct": 7.36,
+  "chart": "charts/D_NATCOPHARM_2026-12-17.png",
+  "found": "2026-12-21 16:34"
+ },
+ {
+  "symbol": "CROMPTON",
+  "tf": "D",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-04 00:00",
+   189.3
+  ],
+  "b": [
+   "2026-12-15 00:00",
+   212.2
+  ],
+  "c": [
+   "2026-12-17 00:00",
+   199.19
+  ],
+  "hug": 1.0,
+  "last_close": 226.5,
+  "signal_date": "2026-12-18 00:00",
+  "signal_close": 217.32,
+  "l50": 209.88,
+  "bars_ago": 1,
+  "risk_pct": 8.34,
+  "chart": "charts/D_CROMPTON_2026-12-17.png",
+  "found": "2026-12-21 16:34"
+ },
+ {
   "symbol": "IGIL",
   "tf": "1H",
   "status": "LOW",
