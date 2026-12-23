@@ -1,6 +1,6 @@
 {
  "tf": "1H",
- "updated": "2026-12-23 13:21 IST",
+ "updated": "2026-12-23 14:10 IST",
  "scanned": 498,
  "signals": [
   {
@@ -131,31 +131,6 @@
    "high_possible": true,
    "c_bars_ago": 2,
    "chart": "charts/1H_AVANTIFEED_2026-12-23_w.png"
-  },
-  {
-   "symbol": "BHARTIHEXA",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 11:15",
-    1452.9
-   ],
-   "b": [
-    "2026-12-22 14:15",
-    1519.1
-   ],
-   "c": [
-    "2026-12-23 10:15",
-    1479.9
-   ],
-   "hug": 1.0,
-   "last_close": 1482.7,
-   "l50_now": 1536.54,
-   "to_l50_pct": 3.63,
-   "high_possible": true,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_BHARTIHEXA_2026-12-23_w.png"
   },
   {
    "symbol": "NUVOCO",
@@ -633,31 +608,6 @@
    "chart": "charts/1H_IOC_2026-12-22_w.png"
   },
   {
-   "symbol": "BIRET",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-03 09:15",
-    311.71
-   ],
-   "b": [
-    "2026-12-07 09:15",
-    320.0
-   ],
-   "c": [
-    "2026-12-15 09:15",
-    313.86
-   ],
-   "hug": 0.8,
-   "last_close": 318.39,
-   "l50_now": 324.35,
-   "to_l50_pct": 1.87,
-   "high_possible": false,
-   "c_bars_ago": 4,
-   "chart": "charts/1H_BIRET_2026-12-15_w.png"
-  },
-  {
    "symbol": "TBOTEK",
    "tf": "1H",
    "status": "WAITING",
@@ -731,6 +681,31 @@
    "high_possible": false,
    "c_bars_ago": 3,
    "chart": "charts/1H_DEVYANI_2026-12-23_w.png"
+  },
+  {
+   "symbol": "BIRET",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-03 09:15",
+    311.71
+   ],
+   "b": [
+    "2026-12-07 09:15",
+    320.0
+   ],
+   "c": [
+    "2026-12-15 09:15",
+    313.86
+   ],
+   "hug": 0.8,
+   "last_close": 316.41,
+   "l50_now": 325.42,
+   "to_l50_pct": 2.85,
+   "high_possible": false,
+   "c_bars_ago": 5,
+   "chart": "charts/1H_BIRET_2026-12-15_w.png"
   },
   {
    "symbol": "PATANJALI",
@@ -1058,30 +1033,6 @@
    "chart": "charts/1H_PFOCUS_2026-12-22_w.png"
   },
   {
-   "symbol": "EMBASSY",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-11-03 09:15",
-    407.0
-   ],
-   "b": [
-    "2026-11-09 09:15",
-    424.98
-   ],
-   "c": [
-    "2026-11-25 09:15",
-    414.56
-   ],
-   "hug": 0.56,
-   "last_close": 422.56,
-   "l50_now": 454.13,
-   "to_l50_pct": 7.47,
-   "high_possible": false,
-   "c_bars_ago": 18
-  },
-  {
    "symbol": "MAZDOCK",
    "tf": "1H",
    "status": "WAITING",
@@ -1103,7 +1054,8 @@
    "l50_now": 2036.09,
    "to_l50_pct": 7.61,
    "high_possible": false,
-   "c_bars_ago": 10
+   "c_bars_ago": 10,
+   "chart": "charts/1H_MAZDOCK_2026-12-22_w.png"
   },
   {
    "symbol": "JINDALSAW",
@@ -1128,6 +1080,30 @@
    "to_l50_pct": 8.18,
    "high_possible": false,
    "c_bars_ago": 10
+  },
+  {
+   "symbol": "EMBASSY",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-11-03 09:15",
+    407.0
+   ],
+   "b": [
+    "2026-11-09 09:15",
+    424.98
+   ],
+   "c": [
+    "2026-11-25 09:15",
+    414.56
+   ],
+   "hug": 0.56,
+   "last_close": 420.23,
+   "l50_now": 455.69,
+   "to_l50_pct": 8.44,
+   "high_possible": false,
+   "c_bars_ago": 19
   },
   {
    "symbol": "ZENTEC",
