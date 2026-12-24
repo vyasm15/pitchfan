@@ -1,86 +1,185 @@
 {
  "tf": "1H",
- "updated": "2026-12-24 15:03 IST",
+ "updated": "2026-12-24 16:06 IST",
  "scanned": 499,
  "signals": [
   {
-   "symbol": "GMRAIRPORT",
+   "symbol": "JAINREC",
    "tf": "1H",
    "status": "HIGH",
    "reason": "closed above L50 without touching L75 first",
    "a": [
-    "2026-12-23 09:15",
-    89.44
+    "2026-12-23 14:15",
+    274.2
    ],
    "b": [
     "2026-12-24 09:15",
-    92.46
+    283.0
    ],
    "c": [
-    "2026-12-24 10:15",
-    90.85
+    "2026-12-24 12:15",
+    278.05
    ],
-   "hug": 1.0,
-   "last_close": 92.06,
-   "signal_date": "2026-12-24 11:15",
-   "signal_close": 92.17,
-   "l50": 92.1,
-   "bars_ago": 2,
-   "risk_pct": 1.43,
-   "chart": "charts/1H_GMRAIRPORT_2026-12-24.png"
-  },
-  {
-   "symbol": "GRAVITA",
-   "tf": "1H",
-   "status": "HIGH",
-   "reason": "closed above L50 without touching L75 first",
-   "a": [
-    "2026-12-23 10:15",
-    1324.4
-   ],
-   "b": [
-    "2026-12-23 13:15",
-    1366.9
-   ],
-   "c": [
-    "2026-12-24 09:15",
-    1339.8
-   ],
-   "hug": 1.0,
-   "last_close": 1377.4,
-   "signal_date": "2026-12-24 10:15",
-   "signal_close": 1383.5,
-   "l50": 1369.6,
-   "bars_ago": 3,
-   "risk_pct": 3.16,
-   "chart": "charts/1H_GRAVITA_2026-12-24.png"
+   "hug": 0.5,
+   "last_close": 292.0,
+   "signal_date": "2026-12-24 14:15",
+   "signal_close": 292.0,
+   "l50": 286.97,
+   "bars_ago": 1,
+   "risk_pct": 4.78,
+   "chart": "charts/1H_JAINREC_2026-12-24.png"
   }
  ],
  "watching": [
   {
-   "symbol": "UCOBANK",
+   "symbol": "BAJAJHFL",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
     "2026-12-22 12:15",
-    22.21
+    76.57
    ],
    "b": [
-    "2026-12-23 09:15",
-    22.78
+    "2026-12-24 09:15",
+    78.37
    ],
    "c": [
-    "2026-12-24 09:15",
-    22.49
+    "2026-12-24 13:15",
+    77.95
    ],
-   "hug": 0.5,
-   "last_close": 22.69,
-   "l50_now": 23.07,
-   "to_l50_pct": 1.66,
+   "hug": 0.33,
+   "last_close": 78.02,
+   "l50_now": 78.66,
+   "to_l50_pct": 0.81,
    "high_possible": true,
-   "c_bars_ago": 4,
-   "chart": "charts/1H_UCOBANK_2026-12-24_w.png"
+   "c_bars_ago": 2,
+   "chart": "charts/1H_BAJAJHFL_2026-12-24_w.png"
+  },
+  {
+   "symbol": "UNIONBANK",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 12:15",
+    190.2
+   ],
+   "b": [
+    "2026-12-24 11:15",
+    197.94
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    195.08
+   ],
+   "hug": 1.0,
+   "last_close": 196.0,
+   "l50_now": 197.88,
+   "to_l50_pct": 0.96,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_UNIONBANK_2026-12-24_w.png"
+  },
+  {
+   "symbol": "CPPLUS",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 11:15",
+    4150.1
+   ],
+   "b": [
+    "2026-12-24 11:15",
+    4449.7
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    4372.3
+   ],
+   "hug": 1.0,
+   "last_close": 4393.8,
+   "l50_now": 4464.91,
+   "to_l50_pct": 1.62,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_CPPLUS_2026-12-24_w.png"
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-23 10:15",
+    334.2
+   ],
+   "b": [
+    "2026-12-24 09:15",
+    344.5
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    341.5
+   ],
+   "hug": 0.33,
+   "last_close": 341.85,
+   "l50_now": 347.48,
+   "to_l50_pct": 1.65,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_FEDERALBNK_2026-12-24_w.png"
+  },
+  {
+   "symbol": "DABUR",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-23 09:15",
+    372.45
+   ],
+   "b": [
+    "2026-12-23 15:15",
+    385.95
+   ],
+   "c": [
+    "2026-12-24 12:15",
+    377.65
+   ],
+   "hug": 1.0,
+   "last_close": 380.35,
+   "l50_now": 387.73,
+   "to_l50_pct": 1.94,
+   "high_possible": true,
+   "c_bars_ago": 3,
+   "chart": "charts/1H_DABUR_2026-12-24_w.png"
+  },
+  {
+   "symbol": "CPPLUS",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-23 09:15",
+    4179.4
+   ],
+   "b": [
+    "2026-12-24 11:15",
+    4449.7
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    4372.3
+   ],
+   "hug": 1.0,
+   "last_close": 4393.8,
+   "l50_now": 4482.73,
+   "to_l50_pct": 2.02,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_CPPLUS_2026-12-24_w.png"
   },
   {
    "symbol": "RADICO",
@@ -100,87 +199,62 @@
     4222.0
    ],
    "hug": 0.0,
-   "last_close": 4232.5,
-   "l50_now": 4303.2,
-   "to_l50_pct": 1.67,
+   "last_close": 4228.0,
+   "l50_now": 4321.99,
+   "to_l50_pct": 2.22,
    "high_possible": true,
-   "c_bars_ago": 2,
+   "c_bars_ago": 4,
    "chart": "charts/1H_RADICO_2026-12-24_w.png"
   },
   {
-   "symbol": "ITCHOTELS",
+   "symbol": "UCOBANK",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
     "2026-12-22 12:15",
-    193.67
-   ],
-   "b": [
-    "2026-12-23 10:15",
-    199.47
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    195.13
-   ],
-   "hug": 0.33,
-   "last_close": 196.75,
-   "l50_now": 200.1,
-   "to_l50_pct": 1.7,
-   "high_possible": true,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_ITCHOTELS_2026-12-24_w.png"
-  },
-  {
-   "symbol": "KPRMILL",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 09:15",
-    1192.1
-   ],
-   "b": [
-    "2026-12-24 09:15",
-    1255.0
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    1231.5
-   ],
-   "hug": 1.0,
-   "last_close": 1233.8,
-   "l50_now": 1255.85,
-   "to_l50_pct": 1.79,
-   "high_possible": true,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_KPRMILL_2026-12-24_w.png"
-  },
-  {
-   "symbol": "RITES",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 12:15",
-    175.0
+    22.21
    ],
    "b": [
     "2026-12-23 09:15",
-    180.34
+    22.78
    ],
    "c": [
-    "2026-12-24 10:15",
-    177.68
+    "2026-12-24 09:15",
+    22.49
    ],
-   "hug": 0.57,
-   "last_close": 178.62,
-   "l50_now": 182.58,
-   "to_l50_pct": 2.22,
+   "hug": 0.5,
+   "last_close": 22.65,
+   "l50_now": 23.18,
+   "to_l50_pct": 2.36,
    "high_possible": true,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_RITES_2026-12-24_w.png"
+   "c_bars_ago": 6,
+   "chart": "charts/1H_UCOBANK_2026-12-24_w.png"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-23 09:15",
+    2452.3
+   ],
+   "b": [
+    "2026-12-23 14:15",
+    2539.0
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    2465.0
+   ],
+   "hug": 0.6,
+   "last_close": 2468.0,
+   "l50_now": 2533.12,
+   "to_l50_pct": 2.64,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_ASIANPAINT_2026-12-24_w.png"
   },
   {
    "symbol": "IFCI",
@@ -200,12 +274,62 @@
     49.95
    ],
    "hug": 0.5,
-   "last_close": 50.06,
-   "l50_now": 51.28,
-   "to_l50_pct": 2.44,
+   "last_close": 50.1,
+   "l50_now": 51.51,
+   "to_l50_pct": 2.82,
    "high_possible": true,
-   "c_bars_ago": 3,
+   "c_bars_ago": 5,
    "chart": "charts/1H_IFCI_2026-12-24_w.png"
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-24 09:15",
+    1252.0
+   ],
+   "b": [
+    "2026-12-24 10:15",
+    1287.0
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    1252.3
+   ],
+   "hug": 1.0,
+   "last_close": 1258.0,
+   "l50_now": 1294.49,
+   "to_l50_pct": 2.9,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_SHYAMMETL_2026-12-24_w.png"
+  },
+  {
+   "symbol": "RITES",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 12:15",
+    175.0
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    180.34
+   ],
+   "c": [
+    "2026-12-24 10:15",
+    177.68
+   ],
+   "hug": 0.57,
+   "last_close": 178.25,
+   "l50_now": 183.62,
+   "to_l50_pct": 3.01,
+   "high_possible": true,
+   "c_bars_ago": 5,
+   "chart": "charts/1H_RITES_2026-12-24_w.png"
   },
   {
    "symbol": "HONASA",
@@ -225,11 +349,11 @@
     573.0
    ],
    "hug": 0.5,
-   "last_close": 575.25,
-   "l50_now": 589.36,
-   "to_l50_pct": 2.45,
+   "last_close": 575.35,
+   "l50_now": 593.33,
+   "to_l50_pct": 3.13,
    "high_possible": true,
-   "c_bars_ago": 2,
+   "c_bars_ago": 4,
    "chart": "charts/1H_HONASA_2026-12-24_w.png"
   },
   {
@@ -250,62 +374,37 @@
     76.4
    ],
    "hug": 0.57,
-   "last_close": 76.73,
-   "l50_now": 78.65,
-   "to_l50_pct": 2.5,
+   "last_close": 76.54,
+   "l50_now": 79.03,
+   "to_l50_pct": 3.25,
    "high_possible": true,
-   "c_bars_ago": 3,
+   "c_bars_ago": 5,
    "chart": "charts/1H_NHPC_2026-12-24_w.png"
   },
   {
-   "symbol": "RKFORGE",
+   "symbol": "RPOWER",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
-    "2026-12-22 12:15",
-    868.05
+    "2026-12-22 09:15",
+    15.11
    ],
    "b": [
     "2026-12-23 09:15",
-    902.2
+    15.78
    ],
    "c": [
-    "2026-12-24 11:15",
-    876.5
+    "2026-12-24 12:15",
+    15.25
    ],
-   "hug": 1.0,
-   "last_close": 882.35,
-   "l50_now": 905.82,
-   "to_l50_pct": 2.66,
+   "hug": 0.56,
+   "last_close": 15.28,
+   "l50_now": 15.79,
+   "to_l50_pct": 3.32,
    "high_possible": true,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_RKFORGE_2026-12-24_w.png"
-  },
-  {
-   "symbol": "ANURAS",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-23 09:15",
-    1297.0
-   ],
-   "b": [
-    "2026-12-23 14:15",
-    1370.1
-   ],
-   "c": [
-    "2026-12-24 11:15",
-    1316.6
-   ],
-   "hug": 0.33,
-   "last_close": 1333.8,
-   "l50_now": 1370.15,
-   "to_l50_pct": 2.73,
-   "high_possible": true,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_ANURAS_2026-12-24_w.png"
+   "c_bars_ago": 3,
+   "chart": "charts/1H_RPOWER_2026-12-24_w.png"
   },
   {
    "symbol": "JMFINANCIL",
@@ -325,62 +424,87 @@
     106.27
    ],
    "hug": 0.43,
-   "last_close": 107.0,
-   "l50_now": 110.06,
-   "to_l50_pct": 2.86,
+   "last_close": 107.03,
+   "l50_now": 110.78,
+   "to_l50_pct": 3.5,
    "high_possible": true,
-   "c_bars_ago": 4,
+   "c_bars_ago": 6,
    "chart": "charts/1H_JMFINANCIL_2026-12-24_w.png"
   },
   {
-   "symbol": "PGEL",
+   "symbol": "RAILTEL",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
-    "2026-12-22 13:15",
-    531.7
+    "2026-12-22 12:15",
+    230.3
    ],
    "b": [
     "2026-12-23 09:15",
-    550.75
+    240.85
    ],
    "c": [
-    "2026-12-24 09:15",
-    537.5
+    "2026-12-24 12:15",
+    234.5
    ],
-   "hug": 0.5,
-   "last_close": 539.85,
-   "l50_now": 558.73,
-   "to_l50_pct": 3.5,
-   "high_possible": true,
-   "c_bars_ago": 4,
-   "chart": "charts/1H_PGEL_2026-12-24_w.png"
-  },
-  {
-   "symbol": "GODFRYPHLP",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 13:15",
-    1595.1
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    1668.7
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    1605.7
-   ],
-   "hug": 0.57,
-   "last_close": 1621.0,
-   "l50_now": 1679.79,
-   "to_l50_pct": 3.63,
+   "hug": 0.44,
+   "last_close": 236.0,
+   "l50_now": 244.39,
+   "to_l50_pct": 3.55,
    "high_possible": true,
    "c_bars_ago": 3,
-   "chart": "charts/1H_GODFRYPHLP_2026-12-24_w.png"
+   "chart": "charts/1H_RAILTEL_2026-12-24_w.png"
+  },
+  {
+   "symbol": "COROMANDEL",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-23 09:15",
+    1996.2
+   ],
+   "b": [
+    "2026-12-24 09:15",
+    2141.3
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    2072.8
+   ],
+   "hug": 0.67,
+   "last_close": 2080.0,
+   "l50_now": 2157.86,
+   "to_l50_pct": 3.74,
+   "high_possible": true,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_COROMANDEL_2026-12-24_w.png"
+  },
+  {
+   "symbol": "URBANCO",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 11:15",
+    193.75
+   ],
+   "b": [
+    "2026-12-23 15:15",
+    208.0
+   ],
+   "c": [
+    "2026-12-24 12:15",
+    200.2
+   ],
+   "hug": 0.67,
+   "last_close": 200.6,
+   "l50_now": 208.17,
+   "to_l50_pct": 3.78,
+   "high_possible": true,
+   "c_bars_ago": 3,
+   "chart": "charts/1H_URBANCO_2026-12-24_w.png"
   },
   {
    "symbol": "TENNIND",
@@ -400,12 +524,112 @@
     453.0
    ],
    "hug": 0.25,
-   "last_close": 459.95,
-   "l50_now": 477.44,
-   "to_l50_pct": 3.8,
+   "last_close": 462.7,
+   "l50_now": 480.77,
+   "to_l50_pct": 3.9,
+   "high_possible": true,
+   "c_bars_ago": 6,
+   "chart": "charts/1H_TENNIND_2026-12-24_w.png"
+  },
+  {
+   "symbol": "GODFRYPHLP",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 13:15",
+    1595.1
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    1668.7
+   ],
+   "c": [
+    "2026-12-24 10:15",
+    1605.7
+   ],
+   "hug": 0.57,
+   "last_close": 1628.4,
+   "l50_now": 1692.25,
+   "to_l50_pct": 3.92,
+   "high_possible": true,
+   "c_bars_ago": 5,
+   "chart": "charts/1H_GODFRYPHLP_2026-12-24_w.png"
+  },
+  {
+   "symbol": "RUBICON",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 13:15",
+    2054.1
+   ],
+   "b": [
+    "2026-12-23 10:15",
+    2158.3
+   ],
+   "c": [
+    "2026-12-24 12:15",
+    2083.8
+   ],
+   "hug": 0.25,
+   "last_close": 2098.7,
+   "l50_now": 2181.3,
+   "to_l50_pct": 3.94,
+   "high_possible": true,
+   "c_bars_ago": 3,
+   "chart": "charts/1H_RUBICON_2026-12-24_w.png"
+  },
+  {
+   "symbol": "PGEL",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 13:15",
+    531.7
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    550.75
+   ],
+   "c": [
+    "2026-12-24 09:15",
+    537.5
+   ],
+   "hug": 0.5,
+   "last_close": 541.0,
+   "l50_now": 562.71,
+   "to_l50_pct": 4.01,
+   "high_possible": true,
+   "c_bars_ago": 6,
+   "chart": "charts/1H_PGEL_2026-12-24_w.png"
+  },
+  {
+   "symbol": "ANURAS",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-23 09:15",
+    1297.0
+   ],
+   "b": [
+    "2026-12-23 14:15",
+    1370.1
+   ],
+   "c": [
+    "2026-12-24 11:15",
+    1316.6
+   ],
+   "hug": 0.33,
+   "last_close": 1325.0,
+   "l50_now": 1383.88,
+   "to_l50_pct": 4.44,
    "high_possible": true,
    "c_bars_ago": 4,
-   "chart": "charts/1H_TENNIND_2026-12-24_w.png"
+   "chart": "charts/1H_ANURAS_2026-12-24_w.png"
   },
   {
    "symbol": "IRFC",
@@ -425,11 +649,11 @@
     76.54
    ],
    "hug": 0.33,
-   "last_close": 77.17,
-   "l50_now": 80.16,
-   "to_l50_pct": 3.87,
+   "last_close": 77.0,
+   "l50_now": 80.79,
+   "to_l50_pct": 4.92,
    "high_possible": true,
-   "c_bars_ago": 4,
+   "c_bars_ago": 6,
    "chart": "charts/1H_IRFC_2026-12-24_w.png"
   },
   {
@@ -450,11 +674,11 @@
     1361.1
    ],
    "hug": 0.43,
-   "last_close": 1391.8,
-   "l50_now": 1447.72,
-   "to_l50_pct": 4.02,
+   "last_close": 1383.7,
+   "l50_now": 1460.99,
+   "to_l50_pct": 5.59,
    "high_possible": true,
-   "c_bars_ago": 4,
+   "c_bars_ago": 6,
    "chart": "charts/1H_CEMPRO_2026-12-24_w.png"
   },
   {
@@ -475,12 +699,37 @@
     105.65
    ],
    "hug": 0.5,
-   "last_close": 106.16,
-   "l50_now": 110.99,
-   "to_l50_pct": 4.55,
+   "last_close": 106.04,
+   "l50_now": 112.02,
+   "to_l50_pct": 5.64,
    "high_possible": true,
-   "c_bars_ago": 4,
+   "c_bars_ago": 6,
    "chart": "charts/1H_IRCON_2026-12-24_w.png"
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - HIGH still possible",
+   "a": [
+    "2026-12-22 12:15",
+    145.5
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    152.84
+   ],
+   "c": [
+    "2026-12-23 13:15",
+    149.77
+   ],
+   "hug": 0.67,
+   "last_close": 152.86,
+   "l50_now": 162.53,
+   "to_l50_pct": 6.33,
+   "high_possible": true,
+   "c_bars_ago": 9,
+   "chart": "charts/1H_BANDHANBNK_2026-12-23_w.png"
   },
   {
    "symbol": "APARINDS",
@@ -500,11 +749,11 @@
     14972.0
    ],
    "hug": 0.29,
-   "last_close": 15061.0,
-   "l50_now": 15821.64,
-   "to_l50_pct": 5.05,
+   "last_close": 15035.0,
+   "l50_now": 16014.94,
+   "to_l50_pct": 6.52,
    "high_possible": true,
-   "c_bars_ago": 3,
+   "c_bars_ago": 5,
    "chart": "charts/1H_APARINDS_2026-12-24_w.png"
   },
   {
@@ -526,61 +775,11 @@
    ],
    "hug": 0.17,
    "last_close": 196.7,
-   "l50_now": 208.51,
-   "to_l50_pct": 6.0,
+   "l50_now": 211.17,
+   "to_l50_pct": 7.36,
    "high_possible": true,
-   "c_bars_ago": 4,
+   "c_bars_ago": 6,
    "chart": "charts/1H_CUB_2026-12-24_w.png"
-  },
-  {
-   "symbol": "BANDHANBNK",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 12:15",
-    145.5
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    152.84
-   ],
-   "c": [
-    "2026-12-23 13:15",
-    149.77
-   ],
-   "hug": 0.67,
-   "last_close": 150.94,
-   "l50_now": 160.43,
-   "to_l50_pct": 6.29,
-   "high_possible": true,
-   "c_bars_ago": 7,
-   "chart": "charts/1H_BANDHANBNK_2026-12-23_w.png"
-  },
-  {
-   "symbol": "NATCOPHARM",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 11:15",
-    830.85
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    898.45
-   ],
-   "c": [
-    "2026-12-24 09:15",
-    856.25
-   ],
-   "hug": 0.17,
-   "last_close": 864.25,
-   "l50_now": 920.03,
-   "to_l50_pct": 6.45,
-   "high_possible": true,
-   "c_bars_ago": 4,
-   "chart": "charts/1H_NATCOPHARM_2026-12-24_w.png"
   },
   {
    "symbol": "PHOENIXLTD",
@@ -600,62 +799,37 @@
     2268.4
    ],
    "hug": 0.5,
-   "last_close": 2290.1,
-   "l50_now": 2442.86,
-   "to_l50_pct": 6.67,
+   "last_close": 2299.7,
+   "l50_now": 2479.69,
+   "to_l50_pct": 7.83,
    "high_possible": true,
-   "c_bars_ago": 7,
+   "c_bars_ago": 9,
    "chart": "charts/1H_PHOENIXLTD_2026-12-23_w.png"
   },
   {
-   "symbol": "ANANTRAJ",
+   "symbol": "NATCOPHARM",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
-    "2026-12-22 14:15",
-    381.6
+    "2026-12-22 11:15",
+    830.85
    ],
    "b": [
-    "2026-12-23 11:15",
-    423.85
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    412.2
-   ],
-   "hug": 0.4,
-   "last_close": 413.75,
-   "l50_now": 451.92,
-   "to_l50_pct": 9.23,
-   "high_possible": true,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_ANANTRAJ_2026-12-24_w.png"
-  },
-  {
-   "symbol": "BLS",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
     "2026-12-23 09:15",
-    253.71
-   ],
-   "b": [
-    "2026-12-23 13:15",
-    290.78
+    898.45
    ],
    "c": [
-    "2026-12-24 11:15",
-    275.32
+    "2026-12-24 09:15",
+    856.25
    ],
-   "hug": 1.0,
-   "last_close": 278.17,
-   "l50_now": 305.13,
-   "to_l50_pct": 9.69,
+   "hug": 0.17,
+   "last_close": 863.25,
+   "l50_now": 931.84,
+   "to_l50_pct": 7.95,
    "high_possible": true,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_BLS_2026-12-24_w.png"
+   "c_bars_ago": 6,
+   "chart": "charts/1H_NATCOPHARM_2026-12-24_w.png"
   },
   {
    "symbol": "IREDA",
@@ -675,62 +849,12 @@
     114.31
    ],
    "hug": 0.83,
-   "last_close": 115.13,
-   "l50_now": 127.29,
-   "to_l50_pct": 10.56,
+   "last_close": 115.4,
+   "l50_now": 129.97,
+   "to_l50_pct": 12.62,
    "high_possible": true,
-   "c_bars_ago": 4,
+   "c_bars_ago": 6,
    "chart": "charts/1H_IREDA_2026-12-24_w.png"
-  },
-  {
-   "symbol": "OLECTRA",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-22 12:15",
-    893.15
-   ],
-   "b": [
-    "2026-12-23 14:15",
-    1060.9
-   ],
-   "c": [
-    "2026-12-24 09:15",
-    967.0
-   ],
-   "hug": 1.0,
-   "last_close": 975.0,
-   "l50_now": 1078.61,
-   "to_l50_pct": 10.63,
-   "high_possible": true,
-   "c_bars_ago": 4,
-   "chart": "charts/1H_OLECTRA_2026-12-24_w.png"
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - HIGH still possible",
-   "a": [
-    "2026-12-23 09:15",
-    2770.0
-   ],
-   "b": [
-    "2026-12-23 15:15",
-    3275.0
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    2895.0
-   ],
-   "hug": 1.0,
-   "last_close": 2930.0,
-   "l50_now": 3271.05,
-   "to_l50_pct": 11.64,
-   "high_possible": true,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_BOSCHLTD_2026-12-24_w.png"
   },
   {
    "symbol": "KAYNES",
@@ -750,37 +874,37 @@
     2672.8
    ],
    "hug": 0.4,
-   "last_close": 2683.2,
-   "l50_now": 3024.06,
-   "to_l50_pct": 12.7,
+   "last_close": 2694.0,
+   "l50_now": 3105.01,
+   "to_l50_pct": 15.26,
    "high_possible": true,
-   "c_bars_ago": 5,
+   "c_bars_ago": 7,
    "chart": "charts/1H_KAYNES_2026-12-23_w.png"
   },
   {
-   "symbol": "ATHERENERG",
+   "symbol": "MMTC",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
-    "2026-12-22 12:15",
-    2100.1
+    "2026-12-23 15:15",
+    48.0
    ],
    "b": [
-    "2026-12-22 13:15",
-    2183.6
+    "2026-12-24 09:15",
+    54.88
    ],
    "c": [
-    "2026-12-23 09:15",
-    2128.5
+    "2026-12-24 13:15",
+    50.52
    ],
-   "hug": 0.5,
-   "last_close": 2164.0,
-   "l50_now": 2457.76,
-   "to_l50_pct": 13.58,
+   "hug": 0.33,
+   "last_close": 51.33,
+   "l50_now": 59.57,
+   "to_l50_pct": 16.06,
    "high_possible": true,
-   "c_bars_ago": 11,
-   "chart": "charts/1H_ATHERENERG_2026-12-23_w.png"
+   "c_bars_ago": 2,
+   "chart": "charts/1H_MMTC_2026-12-24_w.png"
   },
   {
    "symbol": "KIRLOSBROS",
@@ -800,37 +924,37 @@
     1599.9
    ],
    "hug": 0.19,
-   "last_close": 1610.9,
-   "l50_now": 1849.47,
-   "to_l50_pct": 14.81,
+   "last_close": 1606.4,
+   "l50_now": 1865.79,
+   "to_l50_pct": 16.15,
    "high_possible": true,
-   "c_bars_ago": 15,
+   "c_bars_ago": 17,
    "chart": "charts/1H_KIRLOSBROS_2026-12-22_w.png"
   },
   {
-   "symbol": "PIRAMALFIN",
+   "symbol": "ATHERENERG",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - HIGH still possible",
    "a": [
-    "2026-12-17 14:15",
-    1699.9
+    "2026-12-22 12:15",
+    2100.1
    ],
    "b": [
-    "2026-12-18 13:15",
-    1854.8
+    "2026-12-22 13:15",
+    2183.6
    ],
    "c": [
-    "2026-12-21 09:15",
-    1784.6
+    "2026-12-23 09:15",
+    2128.5
    ],
-   "hug": 0.0,
-   "last_close": 1792.1,
-   "l50_now": 2312.79,
-   "to_l50_pct": 29.05,
+   "hug": 0.5,
+   "last_close": 2160.0,
+   "l50_now": 2509.85,
+   "to_l50_pct": 16.2,
    "high_possible": true,
-   "c_bars_ago": 25,
-   "chart": "charts/1H_PIRAMALFIN_2026-12-21_w.png"
+   "c_bars_ago": 13,
+   "chart": "charts/1H_ATHERENERG_2026-12-23_w.png"
   },
   {
    "symbol": "VMM",
@@ -850,12 +974,134 @@
     81.39
    ],
    "hug": 1.0,
-   "last_close": 83.12,
-   "l50_now": 134.86,
-   "to_l50_pct": 62.25,
+   "last_close": 83.05,
+   "l50_now": 138.88,
+   "to_l50_pct": 67.22,
    "high_possible": true,
-   "c_bars_ago": 31,
+   "c_bars_ago": 33,
    "chart": "charts/1H_VMM_2026-12-18_w.png"
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 13:15",
+    149.77
+   ],
+   "b": [
+    "2026-12-24 09:15",
+    152.83
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    150.92
+   ],
+   "hug": 1.0,
+   "last_close": 152.86,
+   "l50_now": 153.57,
+   "to_l50_pct": 0.47,
+   "high_possible": false,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_BANDHANBNK_2026-12-24_w.png"
+  },
+  {
+   "symbol": "SWIGGY",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-22 12:15",
+    204.2
+   ],
+   "b": [
+    "2026-12-24 10:15",
+    210.1
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    204.64
+   ],
+   "hug": 1.0,
+   "last_close": 206.5,
+   "l50_now": 208.18,
+   "to_l50_pct": 0.81,
+   "high_possible": false,
+   "c_bars_ago": 2,
+   "chart": "charts/1H_SWIGGY_2026-12-24_w.png"
+  },
+  {
+   "symbol": "CHOICEIN",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 09:15",
+    362.55
+   ],
+   "b": [
+    "2026-12-23 15:15",
+    370.55
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    363.25
+   ],
+   "hug": 1.0,
+   "last_close": 366.0,
+   "l50_now": 369.2,
+   "to_l50_pct": 0.87,
+   "high_possible": false,
+   "c_bars_ago": 2
+  },
+  {
+   "symbol": "SWIGGY",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 09:15",
+    204.59
+   ],
+   "b": [
+    "2026-12-24 10:15",
+    210.1
+   ],
+   "c": [
+    "2026-12-24 13:15",
+    204.64
+   ],
+   "hug": 1.0,
+   "last_close": 206.5,
+   "l50_now": 208.38,
+   "to_l50_pct": 0.91,
+   "high_possible": false,
+   "c_bars_ago": 2
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 13:15",
+    2268.4
+   ],
+   "b": [
+    "2026-12-24 09:15",
+    2317.9
+   ],
+   "c": [
+    "2026-12-24 12:15",
+    2277.7
+   ],
+   "hug": 0.5,
+   "last_close": 2299.7,
+   "l50_now": 2327.4,
+   "to_l50_pct": 1.2,
+   "high_possible": false,
+   "c_bars_ago": 3
   },
   {
    "symbol": "DEVYANI",
@@ -875,12 +1121,35 @@
     119.87
    ],
    "hug": 1.0,
-   "last_close": 120.52,
-   "l50_now": 121.28,
-   "to_l50_pct": 0.63,
+   "last_close": 120.0,
+   "l50_now": 121.58,
+   "to_l50_pct": 1.31,
    "high_possible": false,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_DEVYANI_2026-12-24_w.png"
+   "c_bars_ago": 4
+  },
+  {
+   "symbol": "VIJAYA",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-22 09:15",
+    1517.0
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    1574.4
+   ],
+   "c": [
+    "2026-12-23 10:15",
+    1542.8
+   ],
+   "hug": 1.0,
+   "last_close": 1608.1,
+   "l50_now": 1630.26,
+   "to_l50_pct": 1.38,
+   "high_possible": false,
+   "c_bars_ago": 12
   },
   {
    "symbol": "JKCEMENT",
@@ -900,184 +1169,57 @@
     4932.5
    ],
    "hug": 1.0,
-   "last_close": 4988.0,
-   "l50_now": 5038.33,
-   "to_l50_pct": 1.01,
+   "last_close": 4989.5,
+   "l50_now": 5059.77,
+   "to_l50_pct": 1.41,
    "high_possible": false,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_JKCEMENT_2026-12-24_w.png"
+   "c_bars_ago": 5
   },
   {
-   "symbol": "SUNTV",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 09:15",
-    547.4
-   ],
-   "b": [
-    "2026-12-23 15:15",
-    559.9
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    552.4
-   ],
-   "hug": 1.0,
-   "last_close": 554.5,
-   "l50_now": 561.19,
-   "to_l50_pct": 1.21,
-   "high_possible": false,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_SUNTV_2026-12-24_w.png"
-  },
-  {
-   "symbol": "SHREECEM",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 11:15",
-    21835.0
-   ],
-   "b": [
-    "2026-12-24 09:15",
-    22325.0
-   ],
-   "c": [
-    "2026-12-24 11:15",
-    21925.0
-   ],
-   "hug": 1.0,
-   "last_close": 22000.0,
-   "l50_now": 22270.08,
-   "to_l50_pct": 1.23,
-   "high_possible": false,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_SHREECEM_2026-12-24_w.png"
-  },
-  {
-   "symbol": "HEXT",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 11:15",
-    465.0
-   ],
-   "b": [
-    "2026-12-24 09:15",
-    479.95
-   ],
-   "c": [
-    "2026-12-24 11:15",
-    468.0
-   ],
-   "hug": 1.0,
-   "last_close": 471.9,
-   "l50_now": 478.47,
-   "to_l50_pct": 1.39,
-   "high_possible": false,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_HEXT_2026-12-24_w.png"
-  },
-  {
-   "symbol": "PARADEEP",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 12:15",
-    145.33
-   ],
-   "b": [
-    "2026-12-23 14:15",
-    148.62
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    145.4
-   ],
-   "hug": 1.0,
-   "last_close": 147.0,
-   "l50_now": 149.18,
-   "to_l50_pct": 1.48,
-   "high_possible": false,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_PARADEEP_2026-12-24_w.png"
-  },
-  {
-   "symbol": "APOLLOTYRE",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 09:15",
-    423.05
-   ],
-   "b": [
-    "2026-12-24 09:15",
-    444.0
-   ],
-   "c": [
-    "2026-12-24 11:15",
-    436.55
-   ],
-   "hug": 1.0,
-   "last_close": 440.35,
-   "l50_now": 446.89,
-   "to_l50_pct": 1.49,
-   "high_possible": false,
-   "c_bars_ago": 2,
-   "chart": "charts/1H_APOLLOTYRE_2026-12-24_w.png"
-  },
-  {
-   "symbol": "RHIM",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-22 09:15",
-    338.95
-   ],
-   "b": [
-    "2026-12-23 13:15",
-    349.95
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    343.75
-   ],
-   "hug": 1.0,
-   "last_close": 344.7,
-   "l50_now": 349.92,
-   "to_l50_pct": 1.51,
-   "high_possible": false,
-   "c_bars_ago": 3,
-   "chart": "charts/1H_RHIM_2026-12-24_w.png"
-  },
-  {
-   "symbol": "TEJASNET",
+   "symbol": "TATATECH",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - L75 already touched (only LOW possible)",
    "a": [
     "2026-12-22 12:15",
-    391.35
+    645.65
    ],
    "b": [
     "2026-12-23 09:15",
-    399.2
+    667.7
    ],
    "c": [
-    "2026-12-24 09:15",
-    391.5
+    "2026-12-24 13:15",
+    649.1
    ],
    "hug": 0.5,
-   "last_close": 393.2,
-   "l50_now": 399.35,
-   "to_l50_pct": 1.56,
+   "last_close": 654.8,
+   "l50_now": 668.52,
+   "to_l50_pct": 2.1,
+   "high_possible": false,
+   "c_bars_ago": 2
+  },
+  {
+   "symbol": "PIIND",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-22 14:15",
+    1270.5
+   ],
+   "b": [
+    "2026-12-23 12:15",
+    1308.8
+   ],
+   "c": [
+    "2026-12-24 11:15",
+    1276.2
+   ],
+   "hug": 0.8,
+   "last_close": 1284.0,
+   "l50_now": 1311.87,
+   "to_l50_pct": 2.17,
    "high_possible": false,
    "c_bars_ago": 4
   },
@@ -1099,107 +1241,35 @@
     377.85
    ],
    "hug": 0.75,
-   "last_close": 383.4,
-   "l50_now": 389.89,
-   "to_l50_pct": 1.69,
+   "last_close": 383.8,
+   "l50_now": 392.65,
+   "to_l50_pct": 2.3,
    "high_possible": false,
-   "c_bars_ago": 5
+   "c_bars_ago": 7
   },
   {
-   "symbol": "PIIND",
+   "symbol": "APOLLOTYRE",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - L75 already touched (only LOW possible)",
    "a": [
-    "2026-12-22 14:15",
-    1270.5
-   ],
-   "b": [
-    "2026-12-23 12:15",
-    1308.8
-   ],
-   "c": [
-    "2026-12-24 11:15",
-    1276.2
-   ],
-   "hug": 0.8,
-   "last_close": 1284.6,
-   "l50_now": 1306.27,
-   "to_l50_pct": 1.69,
-   "high_possible": false,
-   "c_bars_ago": 2
-  },
-  {
-   "symbol": "GRASIM",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 10:15",
-    3042.7
-   ],
-   "b": [
-    "2026-12-23 13:15",
-    3121.9
-   ],
-   "c": [
-    "2026-12-24 09:15",
-    3082.7
-   ],
-   "hug": 0.5,
-   "last_close": 3116.5,
-   "l50_now": 3176.59,
-   "to_l50_pct": 1.93,
-   "high_possible": false,
-   "c_bars_ago": 4
-  },
-  {
-   "symbol": "M&MFIN",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-23 11:15",
-    245.9
+    "2026-12-23 09:15",
+    423.05
    ],
    "b": [
     "2026-12-24 09:15",
-    259.4
+    444.0
    ],
    "c": [
     "2026-12-24 11:15",
-    249.7
+    436.55
    ],
    "hug": 1.0,
-   "last_close": 253.95,
-   "l50_now": 258.92,
-   "to_l50_pct": 1.96,
+   "last_close": 440.5,
+   "l50_now": 451.37,
+   "to_l50_pct": 2.47,
    "high_possible": false,
-   "c_bars_ago": 2
-  },
-  {
-   "symbol": "NHPC",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-21 09:15",
-    75.0
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    78.25
-   ],
-   "c": [
-    "2026-12-24 10:15",
-    76.4
-   ],
-   "hug": 0.57,
-   "last_close": 76.73,
-   "l50_now": 78.24,
-   "to_l50_pct": 1.97,
-   "high_possible": false,
-   "c_bars_ago": 3
+   "c_bars_ago": 4
   },
   {
    "symbol": "ABCAPITAL",
@@ -1219,11 +1289,107 @@
     397.1
    ],
    "hug": 1.0,
-   "last_close": 402.9,
-   "l50_now": 411.59,
-   "to_l50_pct": 2.16,
+   "last_close": 403.55,
+   "l50_now": 413.7,
+   "to_l50_pct": 2.51,
    "high_possible": false,
-   "c_bars_ago": 10
+   "c_bars_ago": 12
+  },
+  {
+   "symbol": "HEXT",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 11:15",
+    465.0
+   ],
+   "b": [
+    "2026-12-24 09:15",
+    479.95
+   ],
+   "c": [
+    "2026-12-24 11:15",
+    468.0
+   ],
+   "hug": 1.0,
+   "last_close": 469.6,
+   "l50_now": 481.52,
+   "to_l50_pct": 2.54,
+   "high_possible": false,
+   "c_bars_ago": 4
+  },
+  {
+   "symbol": "GRASIM",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 10:15",
+    3042.7
+   ],
+   "b": [
+    "2026-12-23 13:15",
+    3121.9
+   ],
+   "c": [
+    "2026-12-24 09:15",
+    3082.7
+   ],
+   "hug": 0.5,
+   "last_close": 3124.1,
+   "l50_now": 3204.07,
+   "to_l50_pct": 2.56,
+   "high_possible": false,
+   "c_bars_ago": 6
+  },
+  {
+   "symbol": "NHPC",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-21 09:15",
+    75.0
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    78.25
+   ],
+   "c": [
+    "2026-12-24 10:15",
+    76.4
+   ],
+   "hug": 0.57,
+   "last_close": 76.54,
+   "l50_now": 78.51,
+   "to_l50_pct": 2.57,
+   "high_possible": false,
+   "c_bars_ago": 5
+  },
+  {
+   "symbol": "M&MFIN",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-23 11:15",
+    245.9
+   ],
+   "b": [
+    "2026-12-24 09:15",
+    259.4
+   ],
+   "c": [
+    "2026-12-24 11:15",
+    249.7
+   ],
+   "hug": 1.0,
+   "last_close": 255.3,
+   "l50_now": 261.9,
+   "to_l50_pct": 2.59,
+   "high_possible": false,
+   "c_bars_ago": 4
   },
   {
    "symbol": "IOC",
@@ -1243,107 +1409,11 @@
     142.81
    ],
    "hug": 0.29,
-   "last_close": 146.48,
-   "l50_now": 149.89,
-   "to_l50_pct": 2.33,
+   "last_close": 146.5,
+   "l50_now": 150.4,
+   "to_l50_pct": 2.66,
    "high_possible": false,
-   "c_bars_ago": 18
-  },
-  {
-   "symbol": "VIJAYA",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-22 09:15",
-    1517.0
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    1574.4
-   ],
-   "c": [
-    "2026-12-23 10:15",
-    1542.8
-   ],
-   "hug": 1.0,
-   "last_close": 1581.5,
-   "l50_now": 1618.56,
-   "to_l50_pct": 2.34,
-   "high_possible": false,
-   "c_bars_ago": 10
-  },
-  {
-   "symbol": "HFCL",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-22 12:15",
-    169.92
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    176.11
-   ],
-   "c": [
-    "2026-12-23 13:15",
-    172.23
-   ],
-   "hug": 0.67,
-   "last_close": 175.98,
-   "l50_now": 180.72,
-   "to_l50_pct": 2.69,
-   "high_possible": false,
-   "c_bars_ago": 7
-  },
-  {
-   "symbol": "FEDERALBNK",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-22 12:15",
-    331.85
-   ],
-   "b": [
-    "2026-12-22 14:15",
-    338.6
-   ],
-   "c": [
-    "2026-12-23 10:15",
-    334.2
-   ],
-   "hug": 1.0,
-   "last_close": 342.0,
-   "l50_now": 351.76,
-   "to_l50_pct": 2.85,
-   "high_possible": false,
-   "c_bars_ago": 10
-  },
-  {
-   "symbol": "WAAREEENER",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-22 12:15",
-    1892.5
-   ],
-   "b": [
-    "2026-12-23 09:15",
-    1969.8
-   ],
-   "c": [
-    "2026-12-24 09:15",
-    1901.0
-   ],
-   "hug": 0.33,
-   "last_close": 1922.3,
-   "l50_now": 1978.65,
-   "to_l50_pct": 2.93,
-   "high_possible": false,
-   "c_bars_ago": 4
+   "c_bars_ago": 20
   },
   {
    "symbol": "BIRET",
@@ -1370,6 +1440,54 @@
    "c_bars_ago": 6
   },
   {
+   "symbol": "WAAREEENER",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-22 12:15",
+    1892.5
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    1969.8
+   ],
+   "c": [
+    "2026-12-24 09:15",
+    1901.0
+   ],
+   "hug": 0.33,
+   "last_close": 1929.6,
+   "l50_now": 1990.43,
+   "to_l50_pct": 3.15,
+   "high_possible": false,
+   "c_bars_ago": 6
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-22 12:15",
+    331.85
+   ],
+   "b": [
+    "2026-12-22 14:15",
+    338.6
+   ],
+   "c": [
+    "2026-12-23 10:15",
+    334.2
+   ],
+   "hug": 1.0,
+   "last_close": 341.85,
+   "l50_now": 354.51,
+   "to_l50_pct": 3.7,
+   "high_possible": false,
+   "c_bars_ago": 12
+  },
+  {
    "symbol": "NBCC",
    "tf": "1H",
    "status": "WAITING",
@@ -1387,11 +1505,35 @@
     71.59
    ],
    "hug": 0.86,
-   "last_close": 72.27,
-   "l50_now": 74.53,
-   "to_l50_pct": 3.13,
+   "last_close": 72.15,
+   "l50_now": 75.14,
+   "to_l50_pct": 4.14,
    "high_possible": false,
-   "c_bars_ago": 3
+   "c_bars_ago": 5
+  },
+  {
+   "symbol": "HFCL",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-22 12:15",
+    169.92
+   ],
+   "b": [
+    "2026-12-23 09:15",
+    176.11
+   ],
+   "c": [
+    "2026-12-23 13:15",
+    172.23
+   ],
+   "hug": 0.67,
+   "last_close": 173.9,
+   "l50_now": 182.21,
+   "to_l50_pct": 4.78,
+   "high_possible": false,
+   "c_bars_ago": 9
   },
   {
    "symbol": "WOCKPHARMA",
@@ -1411,11 +1553,11 @@
     2268.8
    ],
    "hug": 0.4,
-   "last_close": 2292.6,
-   "l50_now": 2380.98,
-   "to_l50_pct": 3.85,
+   "last_close": 2284.8,
+   "l50_now": 2400.96,
+   "to_l50_pct": 5.08,
    "high_possible": false,
-   "c_bars_ago": 4
+   "c_bars_ago": 6
   },
   {
    "symbol": "LAURUSLABS",
@@ -1435,11 +1577,11 @@
     2828.8
    ],
    "hug": 1.0,
-   "last_close": 2914.6,
-   "l50_now": 3039.94,
-   "to_l50_pct": 4.3,
+   "last_close": 2923.0,
+   "l50_now": 3076.58,
+   "to_l50_pct": 5.25,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 11
   },
   {
    "symbol": "TVSMOTOR",
@@ -1459,35 +1601,11 @@
     4224.1
    ],
    "hug": 0.0,
-   "last_close": 4244.0,
-   "l50_now": 4438.07,
-   "to_l50_pct": 4.57,
+   "last_close": 4238.0,
+   "l50_now": 4470.37,
+   "to_l50_pct": 5.48,
    "high_possible": false,
-   "c_bars_ago": 11
-  },
-  {
-   "symbol": "UNOMINDA",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-22 12:15",
-    1315.5
-   ],
-   "b": [
-    "2026-12-22 14:15",
-    1347.7
-   ],
-   "c": [
-    "2026-12-23 09:15",
-    1319.4
-   ],
-   "hug": 0.0,
-   "last_close": 1338.3,
-   "l50_now": 1407.86,
-   "to_l50_pct": 5.2,
-   "high_possible": false,
-   "c_bars_ago": 11
+   "c_bars_ago": 13
   },
   {
    "symbol": "ELGIEQUIP",
@@ -1507,59 +1625,35 @@
     535.65
    ],
    "hug": 1.0,
-   "last_close": 536.65,
-   "l50_now": 564.62,
-   "to_l50_pct": 5.21,
+   "last_close": 536.5,
+   "l50_now": 569.64,
+   "to_l50_pct": 6.18,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 10
   },
   {
-   "symbol": "GALLANTT",
+   "symbol": "UNOMINDA",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - L75 already touched (only LOW possible)",
    "a": [
-    "2026-12-21 09:15",
-    518.35
-   ],
-   "b": [
-    "2026-12-22 09:15",
-    540.35
-   ],
-   "c": [
     "2026-12-22 12:15",
-    523.5
-   ],
-   "hug": 0.5,
-   "last_close": 530.85,
-   "l50_now": 559.09,
-   "to_l50_pct": 5.32,
-   "high_possible": false,
-   "c_bars_ago": 15
-  },
-  {
-   "symbol": "EXIDEIND",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-17 09:15",
-    389.6
+    1315.5
    ],
    "b": [
-    "2026-12-17 10:15",
-    398.0
+    "2026-12-22 14:15",
+    1347.7
    ],
    "c": [
-    "2026-12-18 10:15",
-    391.5
+    "2026-12-23 09:15",
+    1319.4
    ],
-   "hug": 0.33,
-   "last_close": 410.0,
-   "l50_now": 436.43,
-   "to_l50_pct": 6.45,
+   "hug": 0.0,
+   "last_close": 1336.7,
+   "l50_now": 1420.66,
+   "to_l50_pct": 6.28,
    "high_possible": false,
-   "c_bars_ago": 31
+   "c_bars_ago": 13
   },
   {
    "symbol": "EMBASSY",
@@ -1586,6 +1680,30 @@
    "c_bars_ago": 20
   },
   {
+   "symbol": "EXIDEIND",
+   "tf": "1H",
+   "status": "WAITING",
+   "reason": "watching - L75 already touched (only LOW possible)",
+   "a": [
+    "2026-12-17 09:15",
+    389.6
+   ],
+   "b": [
+    "2026-12-17 10:15",
+    398.0
+   ],
+   "c": [
+    "2026-12-18 10:15",
+    391.5
+   ],
+   "hug": 0.33,
+   "last_close": 409.05,
+   "l50_now": 438.98,
+   "to_l50_pct": 7.32,
+   "high_possible": false,
+   "c_bars_ago": 33
+  },
+  {
    "symbol": "DEVYANI",
    "tf": "1H",
    "status": "WAITING",
@@ -1603,35 +1721,11 @@
     119.67
    ],
    "hug": 0.5,
-   "last_close": 120.52,
-   "l50_now": 129.8,
-   "to_l50_pct": 7.7,
+   "last_close": 120.0,
+   "l50_now": 131.34,
+   "to_l50_pct": 9.45,
    "high_possible": false,
-   "c_bars_ago": 11
-  },
-  {
-   "symbol": "CEMPRO",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-18 09:15",
-    1305.2
-   ],
-   "b": [
-    "2026-12-21 11:15",
-    1424.8
-   ],
-   "c": [
-    "2026-12-22 12:15",
-    1352.0
-   ],
-   "hug": 0.71,
-   "last_close": 1391.8,
-   "l50_now": 1518.35,
-   "to_l50_pct": 9.09,
-   "high_possible": false,
-   "c_bars_ago": 15
+   "c_bars_ago": 13
   },
   {
    "symbol": "RHIM",
@@ -1651,35 +1745,35 @@
     338.95
    ],
    "hug": 0.25,
-   "last_close": 344.7,
-   "l50_now": 376.74,
-   "to_l50_pct": 9.3,
+   "last_close": 343.5,
+   "l50_now": 380.27,
+   "to_l50_pct": 10.7,
    "high_possible": false,
-   "c_bars_ago": 18
+   "c_bars_ago": 20
   },
   {
-   "symbol": "MEESHO",
+   "symbol": "CEMPRO",
    "tf": "1H",
    "status": "WAITING",
    "reason": "watching - L75 already touched (only LOW possible)",
    "a": [
-    "2026-12-16 09:15",
-    257.5
+    "2026-12-18 09:15",
+    1305.2
    ],
    "b": [
-    "2026-12-16 10:15",
-    264.15
+    "2026-12-21 11:15",
+    1424.8
    ],
    "c": [
-    "2026-12-17 09:15",
-    257.6
+    "2026-12-22 12:15",
+    1352.0
    ],
-   "hug": 0.8,
-   "last_close": 267.25,
-   "l50_now": 298.83,
-   "to_l50_pct": 11.82,
+   "hug": 0.71,
+   "last_close": 1383.7,
+   "l50_now": 1532.77,
+   "to_l50_pct": 10.77,
    "high_possible": false,
-   "c_bars_ago": 39
+   "c_bars_ago": 17
   },
   {
    "symbol": "MAZDOCK",
@@ -1699,11 +1793,11 @@
     1863.3
    ],
    "hug": 0.6,
-   "last_close": 1876.5,
-   "l50_now": 2123.77,
-   "to_l50_pct": 13.18,
+   "last_close": 1874.1,
+   "l50_now": 2146.28,
+   "to_l50_pct": 14.52,
    "high_possible": false,
-   "c_bars_ago": 18
+   "c_bars_ago": 20
   },
   {
    "symbol": "CUB",
@@ -1724,10 +1818,10 @@
    ],
    "hug": 0.5,
    "last_close": 196.7,
-   "l50_now": 223.54,
-   "to_l50_pct": 13.64,
+   "l50_now": 227.24,
+   "to_l50_pct": 15.53,
    "high_possible": false,
-   "c_bars_ago": 15
+   "c_bars_ago": 17
   },
   {
    "symbol": "JINDALSAW",
@@ -1747,35 +1841,11 @@
     226.77
    ],
    "hug": 0.5,
-   "last_close": 228.41,
-   "l50_now": 263.07,
-   "to_l50_pct": 15.17,
+   "last_close": 228.98,
+   "l50_now": 266.64,
+   "to_l50_pct": 16.45,
    "high_possible": false,
-   "c_bars_ago": 18
-  },
-  {
-   "symbol": "ZENTEC",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-18 14:15",
-    1844.9
-   ],
-   "b": [
-    "2026-12-21 10:15",
-    1955.0
-   ],
-   "c": [
-    "2026-12-22 09:15",
-    1893.6
-   ],
-   "hug": 0.6,
-   "last_close": 1910.5,
-   "l50_now": 2228.81,
-   "to_l50_pct": 16.66,
-   "high_possible": false,
-   "c_bars_ago": 18
+   "c_bars_ago": 20
   },
   {
    "symbol": "SARDAEN",
@@ -1795,59 +1865,11 @@
     447.5
    ],
    "hug": 0.57,
-   "last_close": 451.9,
-   "l50_now": 543.37,
-   "to_l50_pct": 20.24,
+   "last_close": 450.4,
+   "l50_now": 548.95,
+   "to_l50_pct": 21.88,
    "high_possible": false,
-   "c_bars_ago": 31
-  },
-  {
-   "symbol": "SJVN",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-14 15:15",
-    51.67
-   ],
-   "b": [
-    "2026-12-15 11:15",
-    58.45
-   ],
-   "c": [
-    "2026-12-17 09:15",
-    52.39
-   ],
-   "hug": 0.18,
-   "last_close": 62.71,
-   "l50_now": 77.97,
-   "to_l50_pct": 24.33,
-   "high_possible": false,
-   "c_bars_ago": 39
-  },
-  {
-   "symbol": "KPITTECH",
-   "tf": "1H",
-   "status": "WAITING",
-   "reason": "watching - L75 already touched (only LOW possible)",
-   "a": [
-    "2026-12-17 09:15",
-    532.05
-   ],
-   "b": [
-    "2026-12-17 12:15",
-    564.45
-   ],
-   "c": [
-    "2026-12-18 12:15",
-    547.35
-   ],
-   "hug": 0.5,
-   "last_close": 550.85,
-   "l50_now": 691.69,
-   "to_l50_pct": 25.57,
-   "high_possible": false,
-   "c_bars_ago": 29
+   "c_bars_ago": 33
   }
  ]
 }
