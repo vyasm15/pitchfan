@@ -183,8 +183,12 @@ def telegram_check():
                 + (f"; chat id matches one of them: {chat in ids}" if chat else ""))
         if not chat and ids:
             tg_note(f"chat id found: {ids[-1]}  -> add it as the TELEGRAM_CHAT_ID secret")
-        if chat:
-            j = requests.post(base + "/sendMessage", data={"chat_id": chat, "text": "PitchFan test: Telegram is connected."}, timeout=20).json()
+        target = chat or (ids[-1] if ids else "")
+        if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and target:
+            # manual runs only: confirm Telegram works (scheduled runs stay quiet)
+            j = requests.post(base + "/sendMessage", data={"chat_id": target, "text":
+                "Pitchfan scanner: manual run started, Telegram is connected. New signals are sent once; "
+                "signals already sent are not repeated."}, timeout=20).json()
             tg_note("test message: SENT" if j.get("ok") else f"test message: FAILED -> {j.get('description')}")
     except Exception as e:
         tg_note(f"check failed: {e}")
