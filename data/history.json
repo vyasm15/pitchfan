@@ -1,5 +1,67 @@
 [
  {
+  "symbol": "CIPLA",
+  "tf": "W",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-03-30 00:00",
+   1165.7
+  ],
+  "b": [
+   "2026-07-27 00:00",
+   1491.2
+  ],
+  "c": [
+   "2026-10-05 00:00",
+   1292.0
+  ],
+  "hug": 0.78,
+  "top": [
+   "2024-10-07 00:00",
+   1702.05
+  ],
+  "last_close": 1589.5,
+  "signal_date": "2026-12-14 00:00",
+  "signal_close": 1589.5,
+  "l50": 1563.47,
+  "bars_ago": 0,
+  "risk_pct": 18.72,
+  "chart": "charts/W_CIPLA_2026-10-05.png",
+  "found": "2026-12-25 10:58"
+ },
+ {
+  "symbol": "ECLERX",
+  "tf": "D",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-11-20 00:00",
+   1437.5
+  ],
+  "b": [
+   "2026-12-07 00:00",
+   1634.0
+  ],
+  "c": [
+   "2026-12-17 00:00",
+   1505.1
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-08-31 00:00",
+   2062.0
+  ],
+  "last_close": 1659.3,
+  "signal_date": "2026-12-23 00:00",
+  "signal_close": 1659.3,
+  "l50": 1648.2,
+  "bars_ago": 0,
+  "risk_pct": 9.29,
+  "chart": "charts/D_ECLERX_2026-12-17.png",
+  "found": "2026-12-25 10:57"
+ },
+ {
   "symbol": "NATCOPHARM",
   "tf": "D",
   "status": "HIGH",
