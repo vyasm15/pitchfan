@@ -178,7 +178,7 @@ def plot_setup(df, s, path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     ia, ib, ic, js = s._idx
-    lo = max(0, getattr(s, '_top', ia) - 10)
+    lo = max(0, getattr(s, '_top', ia) - 10, ia - 80)
     hi = min(len(df), (js if js >= 0 else ic) + 25)
     d = df.iloc[lo:hi]
     x = np.arange(lo, hi)
@@ -195,8 +195,12 @@ def plot_setup(df, s, path):
                 color=cols[k], lw=2 if k == 0.5 else 1.2, label=f"L{int(k*100)}")
     ax.plot([ib, ic], [H[ib], L[ic]], color="#8d3b4a", lw=2, ls="--", label="diagonal B-C")
     marks = [("A", ia, L[ia]), ("B", ib, H[ib]), ("C", ic, L[ic])]
+    top_note = ""
     if hasattr(s, "_top"):
-        marks.append(("Top", s._top, H[s._top]))
+        if s._top >= lo:
+            marks.append(("Top", s._top, H[s._top]))
+        else:
+            top_note = f"  (top {str(df.index[s._top])[:10]} at {H[s._top]:.2f}, off chart)"
     for name, i, p in marks:
         ax.annotate(name, (i, p), fontsize=12, fontweight="bold", color="red")
     if js >= 0:
@@ -206,7 +210,7 @@ def plot_setup(df, s, path):
     from matplotlib.ticker import ScalarFormatter, NullFormatter
     ax.yaxis.set_major_formatter(ScalarFormatter()); ax.yaxis.set_minor_formatter(ScalarFormatter())
     ax.set_ylim(d["Low"].min() * 0.95, d["High"].max() * 1.08)
-    ax.set_title(f"{s.symbol} {s.tf}  {s.status}: {s.reason}")
+    ax.set_title(f"{s.symbol} {s.tf}  {s.status}: {s.reason}{top_note}", fontsize=10)
     step = max(1, len(x) // 12)
     ax.set_xticks(x[::step])
     ax.set_xticklabels([str(t)[:10] for t in d.index[::step]], rotation=30, fontsize=8)
