@@ -1,24 +1,27 @@
 """Pitchfan reversal rules (core). See README.md for the rules."""
 
-import argparse
 import math
-import os
-import sys
 from dataclasses import dataclass, asdict
 
 import numpy as np
 import pandas as pd
 
 # ---------------------------------------------------------------- settings
-# Each timeframe can have its own settings. Tune these after checking results.
+# All rules are candle counts (no % rules). Tune these after checking results.
+#   min_gap    : at least this many candles from the last top to A (your rule: 20)
+#   min_rally  : at least this many candles from A to B
+#   min_pull   : at least this many candles from B to C
+#   c_confirm  : candles after C that must not make a lower low before C counts
+#   max_wait   : candles after C to wait for the L50 cross
+#   hug        : share of pullback candles B->C that must touch the diagonal (for LOW)
 SETTINGS = {
-    #       pivot candles  min downtrend %  lookback for downtrend  max wait after C  hug ratio
-    "W":  dict(pl=3, pr=2, min_down=20.0, down_lookback=52,  max_wait=20, hug=0.7, min_ab=5.0),
-    "D":  dict(pl=3, pr=2, min_down=15.0, down_lookback=120, max_wait=30, hug=0.7, min_ab=3.0),
-    "1H": dict(pl=3, pr=2, min_down=6.0,  down_lookback=150, max_wait=40, hug=0.7, min_ab=1.5),
+    "W":  dict(min_gap=20, min_rally=3, min_pull=5, c_confirm=2, max_wait=20, hug=0.7),
+    "D":  dict(min_gap=20, min_rally=3, min_pull=5, c_confirm=2, max_wait=30, hug=0.7),
+    "1H": dict(min_gap=20, min_rally=3, min_pull=5, c_confirm=2, max_wait=40, hug=0.7),
 }
+TOP_LOOKBACK = 500   # how far back to look for the last top before A
 LEVELS = (0.0, 0.25, 0.5, 0.75, 1.0)
-TOUCH_TOL = 0.001  # 0.1% tolerance for "touching" a line
+TOUCH_TOL = 0.001  # 0.1% tolerance for "touching" a line (this is a drawing tolerance, not a swing rule)
 
 
 @dataclass
@@ -56,17 +59,15 @@ def diag_value(ib, pb, ic, pc, i):
     return math.exp(lb + (lc - lb) * (i - ib) / (ic - ib))
 
 
-# ---------------------------------------------------------------- pivots
-def pivots(high, low, pl, pr):
-    n = len(high)
-    ph, plo = [], []
-    for i in range(pl, n - pr):
-        h, l = high[i], low[i]
-        if h == max(high[i - pl:i + pr + 1]) and h > max(high[i - pl:i]):
-            ph.append(i)
-        if l == min(low[i - pl:i + pr + 1]) and l < min(low[i - pl:i]):
-            plo.append(i)
-    return ph, plo
+# ---------------------------------------------------------------- swings
+def last_top(H, L, ia):
+    """The top the fall into A started from: highest high since price was last below A."""
+    j = ia - 1
+    stop = max(0, ia - TOP_LOOKBACK)
+    while j > stop and L[j] >= L[ia]:
+        j -= 1
+    seg = H[j:ia] if ia > j else H[ia:ia + 1]
+    return j + int(np.argmax(seg))
 
 
 # ---------------------------------------------------------------- core
@@ -108,50 +109,66 @@ def evaluate(df, ia, ib, ic, cfg):
     return "FAIL", "no L50 cross within max wait", -1, hug
 
 
+def _make(df, symbol, tf, ia, ib, ic, it, res):
+    status, reason, js, hug = res
+    H, L, idx = df["High"].values, df["Low"].values, df.index
+    s = Setup(symbol, tf, status, reason,
+              str(idx[ia])[:16], round(float(L[ia]), 2),
+              str(idx[ib])[:16], round(float(H[ib]), 2),
+              str(idx[ic])[:16], round(float(L[ic]), 2),
+              stop_ref=round(float(L[ic]), 2), hug_ratio=round(hug, 2))
+    s.top_date, s.top_high = str(idx[it])[:16], round(float(H[it]), 2)
+    if js >= 0:
+        s.signal_date = str(idx[js])[:16]
+        s.signal_close = round(float(df["Close"].values[js]), 2)
+        s.l50_at_signal = round(fan_value(ia, L[ia], ib, H[ib], ic, L[ic], 0.5, js), 2)
+        s.bars_ago = len(df) - 1 - js
+    s._idx = (ia, ib, ic, js)
+    s._top = it
+    return s
+
+
 def find_setups(df, symbol, tf, cfg):
+    """Candle-count rules only.
+    Top = highest high since price was last below A.
+    A   = a low that is the lowest since the top, with >= min_gap candles from the top to A.
+    B   = the highest high after A (it moves up while the rally makes new highs), >= min_rally candles after A.
+    C   = the lowest low after B, above A, >= min_pull candles after B, confirmed by c_confirm
+          candles without a lower low. If price breaks below C before L50, the next lower low becomes C.
+          If price goes above B before C is confirmed, B moves up and the pullback starts again.
+          If price goes below A, this A is finished."""
     df = df.dropna(subset=["Open", "High", "Low", "Close"])
-    if len(df) < 40:
+    n = len(df)
+    if n < 40:
         return []
     H, L = df["High"].values, df["Low"].values
-    ph, plo = pivots(H, L, cfg["pl"], cfg["pr"])
-    # the last C may be confirmed only by 'pr' candles; allow it
     setups = []
-    for ia in plo:
-        # considerable downtrend before A
-        lb = max(0, ia - cfg["down_lookback"])
-        prior_high = H[lb:ia].max() if ia > lb else H[ia]
-        if (prior_high - L[ia]) / prior_high * 100 < cfg["min_down"]:
+    for ia in range(1, n - 1):
+        if L[ia] >= L[ia - 1] or L[ia + 1] < L[ia]:   # must be a turning low
             continue
-        # B = first pivot high after A
-        bs = [i for i in ph if i > ia]
-        if not bs:
+        it = last_top(H, L, ia)
+        if ia - it < cfg["min_gap"]:
             continue
-        ib = bs[0]
-        if L[ia:ib + 1].min() < L[ia]:          # new low before B -> A not valid
-            continue
-        if (H[ib] - L[ia]) / L[ia] * 100 < cfg["min_ab"]:
-            continue
-        # C = first pivot low after B, above A, and B stays the highest point
-        cs = [i for i in plo if i > ib]
-        if not cs:
-            continue
-        ic = cs[0]
-        if L[ic] <= L[ia] or H[ib:ic + 1].max() > H[ib]:
-            continue
-        status, reason, js, hug = evaluate(df, ia, ib, ic, cfg)
-        idx = df.index
-        s = Setup(symbol, tf, status, reason,
-                  str(idx[ia])[:16], round(float(L[ia]), 2),
-                  str(idx[ib])[:16], round(float(H[ib]), 2),
-                  str(idx[ic])[:16], round(float(L[ic]), 2),
-                  stop_ref=round(float(L[ic]), 2), hug_ratio=round(hug, 2))
-        if js >= 0:
-            s.signal_date = str(idx[js])[:16]
-            s.signal_close = round(float(df["Close"].values[js]), 2)
-            s.l50_at_signal = round(fan_value(ia, L[ia], ib, H[ib], ic, L[ic], 0.5, js), 2)
-            s.bars_ago = len(df) - 1 - js
-        s._idx = (ia, ib, ic, js)
-        setups.append(s)
+        ib, low_so_far, j = ia, math.inf, ia + 1
+        while j < n:
+            if L[j] < L[ia]:                          # A broken
+                break
+            if H[j] > H[ib]:                          # new high: B moves up, pullback restarts
+                ib, low_so_far = j, math.inf
+                j += 1
+                continue
+            if L[j] < low_so_far:
+                low_so_far = L[j]
+                cc = j + cfg["c_confirm"]
+                if (ib - ia >= cfg["min_rally"] and j - ib >= cfg["min_pull"]
+                        and cc < n and L[j + 1:cc + 1].min() > L[j]):
+                    res = evaluate(df, ia, ib, j, cfg)
+                    if res[0] == "FAIL" and res[1].startswith("broke below C"):
+                        j += 1
+                        continue                      # lower low: try it as the new C
+                    setups.append(_make(df, symbol, tf, ia, ib, j, it, res))
+                    break
+            j += 1
     return setups
 
 
@@ -161,7 +178,7 @@ def plot_setup(df, s, path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     ia, ib, ic, js = s._idx
-    lo = max(0, ia - 30)
+    lo = max(0, getattr(s, '_top', ia) - 10)
     hi = min(len(df), (js if js >= 0 else ic) + 25)
     d = df.iloc[lo:hi]
     x = np.arange(lo, hi)
@@ -177,7 +194,10 @@ def plot_setup(df, s, path):
         ax.plot(xs, [fan_value(ia, L[ia], ib, H[ib], ic, L[ic], k, i) for i in xs],
                 color=cols[k], lw=2 if k == 0.5 else 1.2, label=f"L{int(k*100)}")
     ax.plot([ib, ic], [H[ib], L[ic]], color="#8d3b4a", lw=2, ls="--", label="diagonal B-C")
-    for name, i, p in (("A", ia, L[ia]), ("B", ib, H[ib]), ("C", ic, L[ic])):
+    marks = [("A", ia, L[ia]), ("B", ib, H[ib]), ("C", ic, L[ic])]
+    if hasattr(s, "_top"):
+        marks.append(("Top", s._top, H[s._top]))
+    for name, i, p in marks:
         ax.annotate(name, (i, p), fontsize=12, fontweight="bold", color="red")
     if js >= 0:
         ax.annotate(s.status, (js, df["Close"].values[js]), xytext=(js, df["High"].values[js] * 1.05),
@@ -190,7 +210,7 @@ def plot_setup(df, s, path):
     step = max(1, len(x) // 12)
     ax.set_xticks(x[::step])
     ax.set_xticklabels([str(t)[:10] for t in d.index[::step]], rotation=30, fontsize=8)
-    ax.legend(loc="upper left", fontsize=8)
+    ax.legend(loc="lower left", fontsize=8)
     fig.tight_layout()
     fig.savefig(path, dpi=90)
     plt.close(fig)

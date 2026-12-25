@@ -128,7 +128,7 @@ function card(r,i){
   return `<div class="card${open?' open':''}" data-id="${esc(id)}">
     <button aria-expanded="${open}"><span class="sym">${esc(r.symbol)}<span class="tf">${TFN[r.tf]||esc(r.tf)}</span></span>${pill}<span class="meta">${meta}</span></button>
     <div class="more">${r.chart?`<img loading="lazy" alt="Pitchfan chart for ${esc(r.symbol)}" src="${esc(r.chart)}" onerror="this.remove()">`:''}
-      <p>${esc(r.reason)}. A ${esc(when(r.a?.[0]))} at ${num(r.a?.[1])} · B ${esc(when(r.b?.[0]))} at ${num(r.b?.[1])} · C ${esc(when(r.c?.[0]))} at ${num(r.c?.[1])} · pullback on diagonal ${Math.round((r.hug||0)*100)}%</p>
+      <p>${esc(r.reason)}. ${r.top?.[1]?`Top ${esc(when(r.top[0]))} at ${num(r.top[1])} · `:''}A ${esc(when(r.a?.[0]))} at ${num(r.a?.[1])} · B ${esc(when(r.b?.[0]))} at ${num(r.b?.[1])} · C ${esc(when(r.c?.[0]))} at ${num(r.c?.[1])} · pullback on diagonal ${Math.round((r.hug||0)*100)}%</p>
       <div class="links"><a href="${tvUrl(r.symbol)}" target="_blank" rel="noopener">Open in TradingView</a></div>
     </div></div>`;
 }

@@ -231,7 +231,8 @@ def scan_tf(tf, syms, sent, history, prices=None):
             ia, ib, ic, js = s._idx
             row = {"symbol": sym, "tf": tf, "status": s.status, "reason": s.reason,
                    "a": [s.a_date[:16], s.a_low], "b": [s.b_date[:16], s.b_high], "c": [s.c_date[:16], s.c_low],
-                   "hug": s.hug_ratio, "last_close": round(last_close, 2)}
+                   "hug": s.hug_ratio, "top": [getattr(s, "top_date", "")[:16], getattr(s, "top_high", None)],
+                   "last_close": round(last_close, 2)}
             if s.status in ("HIGH", "LOW") and 0 <= s.bars_ago < RECENT[tf]:
                 row.update(signal_date=s.signal_date, signal_close=s.signal_close, l50=s.l50_at_signal,
                            bars_ago=s.bars_ago, risk_pct=round((s.signal_close - s.c_low) / s.signal_close * 100, 2))

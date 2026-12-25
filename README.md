@@ -43,14 +43,18 @@ After that it runs by itself on weekdays:
 GitHub sometimes starts scheduled runs 5–30 minutes late. Only finished candles are used, so a signal means the candle has **closed** above L50.
 
 ## The rules it uses
-- A = swing low after a downtrend, B = first swing high, C = pullback low above A.
+All swing rules are candle counts; there are no % rules.
+- Top = the highest high before A, since price was last below A. There must be at least 20 candles from the top to A.
+- A = a turning low that is the lowest low since the top.
+- B = the highest high after A, at least 3 candles after A. While the rally keeps making new highs, B moves up.
+- C = the lowest low after B: above A, at least 5 candles after B, and the 2 candles after C make no lower low. If price breaks below C before reaching L50, the next lower low becomes the new C. If price goes above B first, B moves up and the pullback starts again. If price goes below A, that A is finished.
 - Fan from A through the B–C line at 0, 25, 50, 75, 100% (log scale). L50 = brown median, L75 = sky line just below it.
 - Checked only on candles after the diagonal (after C):
   - **HIGH BUY**: first candle to reach L50 closes above it, and no candle touched L75 before it.
   - **LOW BUY**: L75 touched first, but the B→C pullback candles stayed on the diagonal, and the first candle to reach L50 closes above it.
-  - **Fail**: first L50 touch closes below it, price breaks below C, or nothing within the wait limit.
+  - **Fail**: first L50 touch closes below it, price breaks below A or above B first, or nothing within the wait limit.
 
-Settings (minimum downtrend %, wait limit, and so on) are at the top of `pitchfan.py` in `SETTINGS`.
+Settings (candles to the top, rally and pullback length, wait limit, and so on) are at the top of `pitchfan.py` in `SETTINGS`.
 You can edit them on GitHub with the pencil icon.
 
 ## If something goes wrong
