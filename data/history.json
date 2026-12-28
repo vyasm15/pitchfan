@@ -1,5 +1,253 @@
 [
  {
+  "symbol": "SUZLON",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 12:15",
+   30.53
+  ],
+  "b": [
+   "2026-12-23 09:15",
+   31.85
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   30.73
+  ],
+  "hug": 0.38,
+  "top": [
+   "2026-09-09 09:15",
+   46.36
+  ],
+  "last_close": 32.22,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 32.67,
+  "l50": 31.85,
+  "bars_ago": 2,
+  "risk_pct": 5.94,
+  "chart": "charts/1H_SUZLON_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "MOTHERSON",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 12:15",
+   162.19
+  ],
+  "b": [
+   "2026-12-23 14:15",
+   165.5
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   162.91
+  ],
+  "hug": 0.5,
+  "top": [
+   "2026-12-15 09:15",
+   174.7
+  ],
+  "last_close": 166.32,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 165.31,
+  "l50": 165.03,
+  "bars_ago": 2,
+  "risk_pct": 1.45,
+  "chart": "charts/1H_MOTHERSON_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "PNBHOUSING",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 12:15",
+   1056.6
+  ],
+  "b": [
+   "2026-12-24 11:15",
+   1101.0
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   1074.8
+  ],
+  "hug": 0.75,
+  "top": [
+   "2026-11-25 09:15",
+   1226.3
+  ],
+  "last_close": 1111.4,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 1111.0,
+  "l50": 1095.0,
+  "bars_ago": 2,
+  "risk_pct": 3.26,
+  "chart": "charts/1H_PNBHOUSING_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "IOB",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 10:15",
+   27.02
+  ],
+  "b": [
+   "2026-12-24 09:15",
+   27.88
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   27.43
+  ],
+  "hug": 0.17,
+  "top": [
+   "2026-09-04 15:15",
+   33.6
+  ],
+  "last_close": 28.01,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 27.9,
+  "l50": 27.83,
+  "bars_ago": 2,
+  "risk_pct": 1.68,
+  "chart": "charts/1H_IOB_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "GRASIM",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 13:15",
+   3040.6
+  ],
+  "b": [
+   "2026-12-24 11:15",
+   3128.7
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   3078.7
+  ],
+  "hug": 0.5,
+  "top": [
+   "2026-12-10 09:15",
+   3230.0
+  ],
+  "last_close": 3124.3,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 3124.9,
+  "l50": 3119.0,
+  "bars_ago": 2,
+  "risk_pct": 1.48,
+  "chart": "charts/1H_GRASIM_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "ENDURANCE",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 09:15",
+   2826.3
+  ],
+  "b": [
+   "2026-12-24 09:15",
+   2928.2
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   2848.0
+  ],
+  "hug": 0.17,
+  "top": [
+   "2026-12-14 09:15",
+   3065.0
+  ],
+  "last_close": 2948.2,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 2943.5,
+  "l50": 2903.86,
+  "bars_ago": 2,
+  "risk_pct": 3.24,
+  "chart": "charts/1H_ENDURANCE_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "CENTRALBK",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 12:15",
+   31.06
+  ],
+  "b": [
+   "2026-12-24 09:15",
+   32.22
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   31.31
+  ],
+  "hug": 0.17,
+  "top": [
+   "2026-12-14 09:15",
+   36.45
+  ],
+  "last_close": 32.07,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 32.07,
+  "l50": 31.98,
+  "bars_ago": 2,
+  "risk_pct": 2.37,
+  "chart": "charts/1H_CENTRALBK_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
+  "symbol": "ABCAPITAL",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-22 12:15",
+   396.1
+  ],
+  "b": [
+   "2026-12-24 11:15",
+   406.0
+  ],
+  "c": [
+   "2026-12-28 09:15",
+   399.1
+  ],
+  "hug": 0.25,
+  "top": [
+   "2026-11-30 15:15",
+   427.15
+  ],
+  "last_close": 405.0,
+  "signal_date": "2026-12-28 10:15",
+  "signal_close": 406.0,
+  "l50": 404.0,
+  "bars_ago": 2,
+  "risk_pct": 1.7,
+  "chart": "charts/1H_ABCAPITAL_2026-12-28.png",
+  "found": "2026-12-28 13:39"
+ },
+ {
   "symbol": "CIPLA",
   "tf": "W",
   "status": "LOW",
