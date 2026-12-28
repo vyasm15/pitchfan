@@ -1,6 +1,6 @@
 {
  "tf": "1H",
- "updated": "2026-12-28 16:05 IST",
+ "updated": "2026-12-28 16:36 IST",
  "scanned": 499,
  "signals": [],
  "watching": [
@@ -1466,9 +1466,9 @@
     "2026-12-10 09:15",
     851.25
    ],
-   "last_close": 776.95,
+   "last_close": 777.85,
    "l50_now": 862.25,
-   "to_l50_pct": 10.98,
+   "to_l50_pct": 10.85,
    "high_possible": true,
    "c_bars_ago": 3
   },
@@ -2978,9 +2978,9 @@
     "2026-12-16 09:15",
     364.9
    ],
-   "last_close": 338.65,
+   "last_close": 339.15,
    "l50_now": 347.48,
-   "to_l50_pct": 2.61,
+   "to_l50_pct": 2.46,
    "high_possible": false,
    "c_bars_ago": 6
   },
@@ -3062,9 +3062,9 @@
     "2026-11-16 10:15",
     572.85
    ],
-   "last_close": 528.0,
+   "last_close": 528.05,
    "l50_now": 542.39,
-   "to_l50_pct": 2.73,
+   "to_l50_pct": 2.72,
    "high_possible": false,
    "c_bars_ago": 6
   },
