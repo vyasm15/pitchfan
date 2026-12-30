@@ -1,5 +1,253 @@
 [
  {
+  "symbol": "TECHM",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-28 09:15",
+   884.55
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   905.9
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   891.3
+  ],
+  "hug": 0.75,
+  "top": [
+   "2026-12-15 09:15",
+   978.65
+  ],
+  "last_close": 910.3,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 910.3,
+  "l50": 905.29,
+  "bars_ago": 0,
+  "risk_pct": 2.09,
+  "chart": "charts/1H_TECHM_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-28 09:15",
+   156.83
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   159.06
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   156.86
+  ],
+  "hug": 0.75,
+  "top": [
+   "2026-11-27 09:15",
+   166.6
+  ],
+  "last_close": 159.16,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 159.16,
+  "l50": 158.49,
+  "bars_ago": 0,
+  "risk_pct": 1.45,
+  "chart": "charts/1H_TATASTEEL_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "TATAPOWER",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-28 09:15",
+   313.65
+  ],
+  "b": [
+   "2026-12-28 12:15",
+   317.95
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   313.8
+  ],
+  "hug": 0.88,
+  "top": [
+   "2026-09-15 09:15",
+   376.55
+  ],
+  "last_close": 320.75,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 320.75,
+  "l50": 317.8,
+  "bars_ago": 0,
+  "risk_pct": 2.17,
+  "chart": "charts/1H_TATAPOWER_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "PERSISTENT",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-28 09:15",
+   5982.0
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   6134.5
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   6039.0
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-12-09 12:15",
+   6501.5
+  ],
+  "last_close": 6171.0,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 6171.0,
+  "l50": 6136.73,
+  "bars_ago": 0,
+  "risk_pct": 2.14,
+  "chart": "charts/1H_PERSISTENT_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "JSWINFRA",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-28 09:15",
+   318.0
+  ],
+  "b": [
+   "2026-12-28 13:15",
+   326.0
+  ],
+  "c": [
+   "2026-12-29 13:15",
+   319.5
+  ],
+  "hug": 0.83,
+  "top": [
+   "2026-12-21 12:15",
+   336.5
+  ],
+  "last_close": 329.8,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 329.8,
+  "l50": 326.89,
+  "bars_ago": 0,
+  "risk_pct": 3.12,
+  "chart": "charts/1H_JSWINFRA_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "INDIGO",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-28 13:15",
+   5257.5
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   5380.0
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   5285.0
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-12-11 14:15",
+   5820.0
+  ],
+  "last_close": 5405.5,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 5405.5,
+  "l50": 5394.27,
+  "bars_ago": 0,
+  "risk_pct": 2.23,
+  "chart": "charts/1H_INDIGO_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "HCLTECH",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-28 09:15",
+   1384.6
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   1409.0
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   1385.0
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-12-09 15:15",
+   1603.0
+  ],
+  "last_close": 1418.5,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 1418.5,
+  "l50": 1402.84,
+  "bars_ago": 0,
+  "risk_pct": 2.36,
+  "chart": "charts/1H_HCLTECH_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
+  "symbol": "ADANIPORTS",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-24 10:15",
+   1782.5
+  ],
+  "b": [
+   "2026-12-28 12:15",
+   1831.8
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   1815.3
+  ],
+  "hug": 0.88,
+  "top": [
+   "2026-11-11 09:15",
+   1968.5
+  ],
+  "last_close": 1849.3,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 1849.3,
+  "l50": 1843.62,
+  "bars_ago": 0,
+  "risk_pct": 1.84,
+  "chart": "charts/1H_ADANIPORTS_2026-12-29.png",
+  "found": "2026-12-30 11:08"
+ },
+ {
   "symbol": "ZFCVINDIA",
   "tf": "1H",
   "status": "LOW",
