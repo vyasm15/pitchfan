@@ -1,8 +1,6 @@
 name: pitchfan-scan
 on:
-  schedule:
-    - cron: '50 4-9 * * 1-5'   # 10:20 to 15:20 IST, hourly candles
-    - cron: '20 10 * * 1-5'    # 15:50 IST, after close: daily + weekly + hourly
+  # Manual scans only. Scheduled scans are done by market.yml (the all-day runner).
   workflow_dispatch:
     inputs:
       tf:

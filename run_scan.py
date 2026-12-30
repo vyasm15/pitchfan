@@ -78,7 +78,8 @@ def download(syms, tf):
                     out[s] = drop_unfinished(d, tf)
             except Exception:
                 pass
-    print(f"{tf}: prices for {len(out)}/{len(syms)} symbols")
+    last = max((v.index[-1] for v in out.values()), default=None)
+    print(f"{tf}: prices for {len(out)}/{len(syms)} symbols, last finished candle {last}")
     return out
 
 
@@ -99,7 +100,7 @@ def drop_unfinished(d, tf):
         end = last.normalize() + pd.Timedelta(hours=15, minutes=30)
     else:  # weekly candle starts Monday, ends Friday 15:30
         end = last.normalize() + pd.Timedelta(days=4, hours=15, minutes=30)
-    if now < end + pd.Timedelta(minutes=5):
+    if now < end + pd.Timedelta(minutes=1):
         d = d.iloc[:-1]
     return d
 

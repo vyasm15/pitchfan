@@ -36,11 +36,12 @@ Everything below can be done on your Android phone in Chrome. It is free.
 2. Tap **pitchfan-scan → Run workflow → Run workflow**. A full scan of Nifty 500 takes about 5–15 minutes.
 3. When it turns green, refresh your page. New signals also arrive in Telegram with a chart.
 
-After that it runs by itself on weekdays:
-- every hour from 10:20 to 15:20 IST for hourly candles,
-- at 15:50 IST for daily, weekly and the last hourly candle.
-
-GitHub sometimes starts scheduled runs 5–30 minutes late. Only finished candles are used, so a signal means the candle has **closed** above L50.
+After that it runs by itself on weekdays. An all-day runner (`market.yml` + `runner.py`) starts before the
+market opens and scans about 90 seconds after each candle closes:
+- hourly candles: 10:16:30, 11:16:30, ... 15:16:30 and 15:31:30 IST
+- daily and weekly candles: 15:31:30 IST
+If GitHub starts it late, it catches up at once. Backup start times cover a dropped start.
+`scan.yml` is for manual scans (Actions → pitchfan-scan → Run workflow).
 
 ## The rules it uses
 All swing rules are candle counts; there are no % rules.
