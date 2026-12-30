@@ -1,5 +1,98 @@
 [
  {
+  "symbol": "RADICO",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-28 13:15",
+   4188.1
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   4239.1
+  ],
+  "c": [
+   "2026-12-29 15:15",
+   4193.1
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-11-30 15:15",
+   4808.6
+  ],
+  "last_close": 4301.6,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 4300.6,
+  "l50": 4234.77,
+  "bars_ago": 1,
+  "risk_pct": 2.5,
+  "chart": "charts/1H_RADICO_2026-12-29.png",
+  "found": "2026-12-30 12:06"
+ },
+ {
+  "symbol": "NUVOCO",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-24 09:15",
+   325.4
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   339.4
+  ],
+  "c": [
+   "2026-12-29 15:15",
+   332.55
+  ],
+  "hug": 0.4,
+  "top": [
+   "2026-12-18 14:15",
+   337.3
+  ],
+  "last_close": 335.3,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 340.8,
+  "l50": 338.49,
+  "bars_ago": 1,
+  "risk_pct": 2.42,
+  "chart": "charts/1H_NUVOCO_2026-12-29.png",
+  "found": "2026-12-30 12:06"
+ },
+ {
+  "symbol": "HEROMOTOCO",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-28 09:15",
+   5167.5
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   5310.5
+  ],
+  "c": [
+   "2026-12-29 15:15",
+   5216.0
+  ],
+  "hug": 0.6,
+  "top": [
+   "2026-12-15 11:15",
+   5380.0
+  ],
+  "last_close": 5270.0,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 5307.5,
+  "l50": 5301.75,
+  "bars_ago": 1,
+  "risk_pct": 1.72,
+  "chart": "charts/1H_HEROMOTOCO_2026-12-29.png",
+  "found": "2026-12-30 12:06"
+ },
+ {
   "symbol": "TECHM",
   "tf": "1H",
   "status": "LOW",
