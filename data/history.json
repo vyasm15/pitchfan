@@ -1,5 +1,36 @@
 [
  {
+  "symbol": "ACC",
+  "tf": "1H",
+  "status": "LOW",
+  "reason": "touched L75 first, pullback hugged diagonal, closed above L50",
+  "a": [
+   "2026-12-22 13:15",
+   1017.1
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   1071.8
+  ],
+  "c": [
+   "2026-12-29 14:15",
+   1047.0
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-11-23 09:15",
+   1290.6
+  ],
+  "last_close": 1025.8,
+  "signal_date": "2026-12-30 09:15",
+  "signal_close": 1072.1,
+  "l50": 1066.67,
+  "bars_ago": 3,
+  "risk_pct": 2.34,
+  "chart": "charts/1H_ACC_2026-12-29.png",
+  "found": "2026-12-30 13:16"
+ },
+ {
   "symbol": "RADICO",
   "tf": "1H",
   "status": "HIGH",
