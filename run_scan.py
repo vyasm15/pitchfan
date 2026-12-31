@@ -10,6 +10,7 @@ import datetime as dt
 import glob
 import io
 import json
+import math
 import os
 import time
 
@@ -263,8 +264,12 @@ def scan_tf(tf, syms, sent, history, prices=None):
             elif s.status == "WAITING":
                 i = len(df) - 1
                 l50 = fan_value(ia, s.a_low, ib, s.b_high, ic, s.c_low, 0.5, i)
+                l50_next = fan_value(ia, s.a_low, ib, s.b_high, ic, s.c_low, 0.5, i + 1)
                 row.update(l50_now=round(l50, 2), to_l50_pct=round((l50 - last_close) / last_close * 100, 2),
-                           high_possible=s.reason.endswith("HIGH still possible"), c_bars_ago=i - ic)
+                           high_possible=s.reason.endswith("HIGH still possible"), c_bars_ago=i - ic,
+                           # for the live trader: L50 moves by this log-step per candle; last finished candle
+                           l50_logslope=math.log(l50_next / l50), last_candle=str(df.index[-1])[:16],
+                           hug_ok=s.hug_ratio >= cfg["hug"])
                 watching.append(row)
     watching.sort(key=lambda r: (not r["high_possible"], r["to_l50_pct"]))
     for r in watching[:MAX_WATCH_CHARTS]:
