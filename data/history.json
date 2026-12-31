@@ -1,5 +1,36 @@
 [
  {
+  "symbol": "BAJAJHLDNG",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-24 12:15",
+   11257.0
+  ],
+  "b": [
+   "2026-12-29 09:15",
+   11806.0
+  ],
+  "c": [
+   "2026-12-31 11:15",
+   11298.0
+  ],
+  "hug": 0.2,
+  "top": [
+   "2026-12-01 09:15",
+   12889.0
+  ],
+  "last_close": 11640.0,
+  "signal_date": "2026-12-31 12:15",
+  "signal_close": 11699.0,
+  "l50": 11690.26,
+  "bars_ago": 1,
+  "risk_pct": 3.43,
+  "chart": "charts/1H_BAJAJHLDNG_2026-12-31.png",
+  "found": "2026-12-31 14:16"
+ },
+ {
   "symbol": "CPPLUS",
   "tf": "1H",
   "status": "LOW",
