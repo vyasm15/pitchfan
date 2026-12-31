@@ -1,7 +1,7 @@
 {
  "tf": "W",
- "updated": "2026-12-30 15:32 IST",
- "scanned": 494,
+ "updated": "2026-12-31 15:32 IST",
+ "scanned": 493,
  "signals": [
   {
    "symbol": "CIPLA",
@@ -62,6 +62,9 @@
    "to_l50_pct": 27.99,
    "high_possible": true,
    "c_bars_ago": 5,
+   "l50_logslope": 0.01832132434784739,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_ECLERX_2026-11-16_w.png"
   },
   {
@@ -91,6 +94,9 @@
    "to_l50_pct": 32.77,
    "high_possible": true,
    "c_bars_ago": 2,
+   "l50_logslope": 0.014954976082568003,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_LLOYDSME_2026-12-07_w.png"
   },
   {
@@ -120,6 +126,9 @@
    "to_l50_pct": 37.07,
    "high_possible": true,
    "c_bars_ago": 7,
+   "l50_logslope": 0.022991696358904124,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_APARINDS_2026-11-02_w.png"
   },
   {
@@ -149,6 +158,9 @@
    "to_l50_pct": 37.72,
    "high_possible": true,
    "c_bars_ago": 4,
+   "l50_logslope": 0.018133076645000308,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_OFSS_2026-11-23_w.png"
   },
   {
@@ -178,6 +190,9 @@
    "to_l50_pct": 38.28,
    "high_possible": true,
    "c_bars_ago": 8,
+   "l50_logslope": 0.019757812050992037,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_NAUKRI_2026-10-26_w.png"
   },
   {
@@ -207,6 +222,9 @@
    "to_l50_pct": 39.04,
    "high_possible": true,
    "c_bars_ago": 12,
+   "l50_logslope": 0.0070130400601513525,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_INDUSTOWER_2026-09-28_w.png"
   },
   {
@@ -236,6 +254,9 @@
    "to_l50_pct": 40.1,
    "high_possible": true,
    "c_bars_ago": 4,
+   "l50_logslope": 0.032756990308394233,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_WELCORP_2026-11-23_w.png"
   },
   {
@@ -265,6 +286,9 @@
    "to_l50_pct": 42.26,
    "high_possible": true,
    "c_bars_ago": 9,
+   "l50_logslope": 0.016117713120106455,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_TATACOMM_2026-10-19_w.png"
   },
   {
@@ -294,6 +318,9 @@
    "to_l50_pct": 43.91,
    "high_possible": true,
    "c_bars_ago": 8,
+   "l50_logslope": 0.01627661871828866,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_TATATECH_2026-10-26_w.png"
   },
   {
@@ -323,6 +350,9 @@
    "to_l50_pct": 49.06,
    "high_possible": true,
    "c_bars_ago": 4,
+   "l50_logslope": 0.031189002874415804,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_HFCL_2026-11-23_w.png"
   },
   {
@@ -352,6 +382,9 @@
    "to_l50_pct": 60.52,
    "high_possible": true,
    "c_bars_ago": 7,
+   "l50_logslope": 0.016549603719766028,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_KIRLOSENG_2026-11-02_w.png"
   },
   {
@@ -381,6 +414,9 @@
    "to_l50_pct": 60.7,
    "high_possible": true,
    "c_bars_ago": 9,
+   "l50_logslope": 0.015884624554016277,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_TRITURBINE_2026-10-19_w.png"
   },
   {
@@ -410,6 +446,9 @@
    "to_l50_pct": 62.6,
    "high_possible": true,
    "c_bars_ago": 4,
+   "l50_logslope": 0.022669622542252993,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_SCHNEIDER_2026-11-23_w.png"
   },
   {
@@ -439,6 +478,9 @@
    "to_l50_pct": 73.56,
    "high_possible": true,
    "c_bars_ago": 9,
+   "l50_logslope": 0.01848529948425246,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_ELECON_2026-10-19_w.png"
   },
   {
@@ -468,6 +510,9 @@
    "to_l50_pct": 135.1,
    "high_possible": true,
    "c_bars_ago": 16,
+   "l50_logslope": 0.04441471190678648,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_BBOX_2026-08-31_w.png"
   },
   {
@@ -497,6 +542,9 @@
    "to_l50_pct": 4.24,
    "high_possible": false,
    "c_bars_ago": 7,
+   "l50_logslope": 0.019967310912390197,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_DATAPATTNS_2026-11-02_w.png"
   },
   {
@@ -526,6 +574,9 @@
    "to_l50_pct": 5.81,
    "high_possible": false,
    "c_bars_ago": 12,
+   "l50_logslope": 0.005224072134028664,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_BANKBARODA_2026-09-28_w.png"
   },
   {
@@ -555,6 +606,9 @@
    "to_l50_pct": 9.54,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.028149332538405743,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_AEGISLOG_2026-10-26_w.png"
   },
   {
@@ -584,6 +638,9 @@
    "to_l50_pct": 10.93,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.0123688925963581,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_ABB_2026-10-26_w.png"
   },
   {
@@ -613,6 +670,9 @@
    "to_l50_pct": 11.43,
    "high_possible": false,
    "c_bars_ago": 7,
+   "l50_logslope": 0.006386524644338755,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_JSL_2026-11-02_w.png"
   },
   {
@@ -642,6 +702,9 @@
    "to_l50_pct": 13.16,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.007149176728938199,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_ASIANPAINT_2026-10-26_w.png"
   },
   {
@@ -671,6 +734,9 @@
    "to_l50_pct": 13.32,
    "high_possible": false,
    "c_bars_ago": 4,
+   "l50_logslope": 0.021582955380200112,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_AZAD_2026-11-23_w.png"
   },
   {
@@ -700,6 +766,9 @@
    "to_l50_pct": 13.67,
    "high_possible": false,
    "c_bars_ago": 9,
+   "l50_logslope": 0.007902117734586198,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_HDFCAMC_2026-10-19_w.png"
   },
   {
@@ -729,6 +798,9 @@
    "to_l50_pct": 15.66,
    "high_possible": false,
    "c_bars_ago": 9,
+   "l50_logslope": 0.006645798435724374,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_LICI_2026-10-19_w.png"
   },
   {
@@ -758,6 +830,9 @@
    "to_l50_pct": 17.45,
    "high_possible": false,
    "c_bars_ago": 7,
+   "l50_logslope": 0.0096769623109686,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_MGL_2026-11-02_w.png"
   },
   {
@@ -787,6 +862,9 @@
    "to_l50_pct": 17.9,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.009126622518235393,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_RAINBOW_2026-10-26_w.png"
   },
   {
@@ -816,6 +894,9 @@
    "to_l50_pct": 17.96,
    "high_possible": false,
    "c_bars_ago": 7,
+   "l50_logslope": 0.012783826978024385,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_SOLARINDS_2026-11-02_w.png"
   },
   {
@@ -845,6 +926,9 @@
    "to_l50_pct": 18.37,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.010353870053426893,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_OBEROIRLTY_2026-10-26_w.png"
   },
   {
@@ -874,6 +958,9 @@
    "to_l50_pct": 18.69,
    "high_possible": false,
    "c_bars_ago": 12,
+   "l50_logslope": 0.01852253460056011,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_ANGELONE_2026-09-28_w.png"
   },
   {
@@ -903,6 +990,9 @@
    "to_l50_pct": 18.85,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.00929892299511974,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_ELGIEQUIP_2026-10-26_w.png"
   },
   {
@@ -932,6 +1022,9 @@
    "to_l50_pct": 19.09,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.011298397494519077,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_DIXON_2026-10-26_w.png"
   },
   {
@@ -961,6 +1054,9 @@
    "to_l50_pct": 19.36,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.009332912267778446,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_KAJARIACER_2026-10-26_w.png"
   },
   {
@@ -990,6 +1086,9 @@
    "to_l50_pct": 20.32,
    "high_possible": false,
    "c_bars_ago": 9,
+   "l50_logslope": 0.014237728677516971,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_EXIDEIND_2026-10-19_w.png"
   },
   {
@@ -1019,6 +1118,9 @@
    "to_l50_pct": 20.77,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.013861527107672408,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_JSWINFRA_2026-10-26_w.png"
   },
   {
@@ -1048,6 +1150,9 @@
    "to_l50_pct": 21.4,
    "high_possible": false,
    "c_bars_ago": 9,
+   "l50_logslope": 0.016105108828451554,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true,
    "chart": "charts/W_PRESTIGE_2026-10-19_w.png"
   },
   {
@@ -1077,6 +1182,9 @@
    "to_l50_pct": 21.56,
    "high_possible": false,
    "c_bars_ago": 12,
+   "l50_logslope": 0.015285083070750688,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_TRENT_2026-09-28_w.png"
   },
   {
@@ -1106,6 +1214,9 @@
    "to_l50_pct": 21.68,
    "high_possible": false,
    "c_bars_ago": 8,
+   "l50_logslope": 0.007040031221482171,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_BAJAJHFL_2026-10-26_w.png"
   },
   {
@@ -1135,6 +1246,9 @@
    "to_l50_pct": 22.75,
    "high_possible": false,
    "c_bars_ago": 9,
+   "l50_logslope": 0.015646892438328047,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_KPRMILL_2026-10-19_w.png"
   },
   {
@@ -1164,6 +1278,9 @@
    "to_l50_pct": 23.1,
    "high_possible": false,
    "c_bars_ago": 9,
+   "l50_logslope": 0.017248324845468177,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_GLAXO_2026-10-19_w.png"
   },
   {
@@ -1193,6 +1310,9 @@
    "to_l50_pct": 24.53,
    "high_possible": false,
    "c_bars_ago": 14,
+   "l50_logslope": 0.00859358662019919,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false,
    "chart": "charts/W_LEMONTREE_2026-09-14_w.png"
   },
   {
@@ -1221,7 +1341,10 @@
    "l50_now": 162963.61,
    "to_l50_pct": 24.89,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.004971687911634668,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "FACT",
@@ -1249,7 +1372,10 @@
    "l50_now": 1004.02,
    "to_l50_pct": 24.96,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.010526100189979489,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "JSWENERGY",
@@ -1277,7 +1403,10 @@
    "l50_now": 594.14,
    "to_l50_pct": 25.06,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.006990893466124271,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "HEROMOTOCO",
@@ -1305,7 +1434,10 @@
    "l50_now": 6563.66,
    "to_l50_pct": 25.5,
    "high_possible": false,
-   "c_bars_ago": 11
+   "c_bars_ago": 11,
+   "l50_logslope": 0.01360271257888713,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true
   },
   {
    "symbol": "BALRAMCHIN",
@@ -1333,7 +1465,10 @@
    "l50_now": 813.64,
    "to_l50_pct": 25.77,
    "high_possible": false,
-   "c_bars_ago": 7
+   "c_bars_ago": 7,
+   "l50_logslope": 0.015131396485983748,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "CAMS",
@@ -1361,7 +1496,10 @@
    "l50_now": 910.67,
    "to_l50_pct": 26.39,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.01021601096948816,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "JKCEMENT",
@@ -1389,7 +1527,10 @@
    "l50_now": 6317.61,
    "to_l50_pct": 26.62,
    "high_possible": false,
-   "c_bars_ago": 14
+   "c_bars_ago": 14,
+   "l50_logslope": 0.010780744834647667,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "CARBORUNIV",
@@ -1417,7 +1558,10 @@
    "l50_now": 1301.66,
    "to_l50_pct": 28.34,
    "high_possible": false,
-   "c_bars_ago": 4
+   "c_bars_ago": 4,
+   "l50_logslope": 0.014647575467947961,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true
   },
   {
    "symbol": "DEEPAKFERT",
@@ -1445,7 +1589,10 @@
    "l50_now": 1717.42,
    "to_l50_pct": 28.38,
    "high_possible": false,
-   "c_bars_ago": 7
+   "c_bars_ago": 7,
+   "l50_logslope": 0.017544435254836777,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "GRAVITA",
@@ -1473,7 +1620,10 @@
    "l50_now": 1798.85,
    "to_l50_pct": 30.71,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.009225705601828324,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "VBL",
@@ -1501,7 +1651,10 @@
    "l50_now": 547.34,
    "to_l50_pct": 30.88,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.009288782560157733,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "PERSISTENT",
@@ -1529,7 +1682,10 @@
    "l50_now": 7946.04,
    "to_l50_pct": 31.67,
    "high_possible": false,
-   "c_bars_ago": 12
+   "c_bars_ago": 12,
+   "l50_logslope": 0.025081994205841326,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true
   },
   {
    "symbol": "NUVOCO",
@@ -1557,7 +1713,10 @@
    "l50_now": 433.53,
    "to_l50_pct": 32.3,
    "high_possible": false,
-   "c_bars_ago": 14
+   "c_bars_ago": 14,
+   "l50_logslope": 0.01155553492081916,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "LODHA",
@@ -1585,7 +1744,10 @@
    "l50_now": 1571.65,
    "to_l50_pct": 32.41,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.02320207161837833,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "ARE&M",
@@ -1613,7 +1775,10 @@
    "l50_now": 934.82,
    "to_l50_pct": 33.94,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.008765289815715798,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "J&KBANK",
@@ -1641,7 +1806,10 @@
    "l50_now": 184.55,
    "to_l50_pct": 34.04,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.012540940484939336,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "DEEPAKNTR",
@@ -1669,7 +1837,10 @@
    "l50_now": 2199.26,
    "to_l50_pct": 40.07,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.014243698316069477,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "KALYANKJIL",
@@ -1697,7 +1868,10 @@
    "l50_now": 1013.61,
    "to_l50_pct": 41.31,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.04039846944976753,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "TATAINVEST",
@@ -1725,7 +1899,10 @@
    "l50_now": 817.41,
    "to_l50_pct": 41.62,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.010965993868760331,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "KIRLOSBROS",
@@ -1753,7 +1930,10 @@
    "l50_now": 2320.69,
    "to_l50_pct": 44.47,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.014550921540270406,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "LTM",
@@ -1781,7 +1961,10 @@
    "l50_now": 5963.4,
    "to_l50_pct": 45.17,
    "high_possible": false,
-   "c_bars_ago": 11
+   "c_bars_ago": 11,
+   "l50_logslope": 0.020996392465843183,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": true
   },
   {
    "symbol": "TITAGARH",
@@ -1809,7 +1992,10 @@
    "l50_now": 1037.98,
    "to_l50_pct": 45.77,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.015833527724351072,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "GODREJIND",
@@ -1837,7 +2023,10 @@
    "l50_now": 1538.71,
    "to_l50_pct": 45.96,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.019115486128977198,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "HBLENGINE",
@@ -1865,7 +2054,10 @@
    "l50_now": 1093.73,
    "to_l50_pct": 50.62,
    "high_possible": false,
-   "c_bars_ago": 16
+   "c_bars_ago": 16,
+   "l50_logslope": 0.015236470771758246,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "CARTRADE",
@@ -1893,7 +2085,10 @@
    "l50_now": 3562.37,
    "to_l50_pct": 52.35,
    "high_possible": false,
-   "c_bars_ago": 8
+   "c_bars_ago": 8,
+   "l50_logslope": 0.0235418165525534,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "BEML",
@@ -1921,7 +2116,10 @@
    "l50_now": 3746.78,
    "to_l50_pct": 57.2,
    "high_possible": false,
-   "c_bars_ago": 20
+   "c_bars_ago": 20,
+   "l50_logslope": 0.026765633624169317,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "WOCKPHARMA",
@@ -1949,7 +2147,10 @@
    "l50_now": 3824.46,
    "to_l50_pct": 67.39,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.03226337980111532,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   },
   {
    "symbol": "CEMPRO",
@@ -1977,7 +2178,10 @@
    "l50_now": 2511.83,
    "to_l50_pct": 81.25,
    "high_possible": false,
-   "c_bars_ago": 9
+   "c_bars_ago": 9,
+   "l50_logslope": 0.041220029319019184,
+   "last_candle": "2026-12-21 00:00",
+   "hug_ok": false
   }
  ]
 }
