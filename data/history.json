@@ -1,5 +1,67 @@
 [
  {
+  "symbol": "RBLBANK",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-31 09:15",
+   402.75
+  ],
+  "b": [
+   "2026-12-31 12:15",
+   410.2
+  ],
+  "c": [
+   "2027-01-01 13:15",
+   404.0
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-12-24 14:15",
+   418.1
+  ],
+  "last_close": 410.75,
+  "signal_date": "2027-01-01 14:15",
+  "signal_close": 410.65,
+  "l50": 410.22,
+  "bars_ago": 1,
+  "risk_pct": 1.62,
+  "chart": "charts/1H_RBLBANK_2027-01-01.png",
+  "found": "2027-01-01 15:31"
+ },
+ {
+  "symbol": "ICICILIFE",
+  "tf": "1H",
+  "status": "HIGH",
+  "reason": "closed above L50 without touching L75 first",
+  "a": [
+   "2026-12-31 09:15",
+   430.25
+  ],
+  "b": [
+   "2026-12-31 15:15",
+   437.95
+  ],
+  "c": [
+   "2027-01-01 13:15",
+   430.5
+  ],
+  "hug": 1.0,
+  "top": [
+   "2026-12-01 09:15",
+   497.8
+  ],
+  "last_close": 435.7,
+  "signal_date": "2027-01-01 14:15",
+  "signal_close": 436.0,
+  "l50": 435.85,
+  "bars_ago": 1,
+  "risk_pct": 1.26,
+  "chart": "charts/1H_ICICILIFE_2027-01-01.png",
+  "found": "2027-01-01 15:31"
+ },
+ {
   "symbol": "GODREJCP",
   "tf": "1H",
   "status": "LOW",
